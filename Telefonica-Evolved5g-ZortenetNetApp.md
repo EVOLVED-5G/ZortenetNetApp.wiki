@@ -6,7 +6,7 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 1 |
+| MEDIUM | 1 |
 
 ***
 
@@ -14,6 +14,6 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
-|CRITICAL|[CVE-2022-24065](https://nvd.nist.gov/vuln/detail/CVE-2022-24065)|The package cookiecutter before 2.1.1 are vulnerable to Command Inject ...|cookiecutter|1.7.3|2.1.1|
+|MEDIUM|[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)|Unintended leak of Proxy-Authorization header|requests|2.26.0|2.31.0|
 ***
-Date: 2022-09-19
+Date: 2023-05-26
