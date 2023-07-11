@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 9 |
-| HIGH | 60 |
+| HIGH | 62 |
 | MEDIUM | 145 |
 | LOW | 512 |
-| UNKNOWN | 5 |
+| UNKNOWN | 3 |
 
 ***
 
@@ -18,12 +18,12 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
-|CRITICAL|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|libtiff 4.5.0 is vulnerable to Buffer Overflow via /libtiff/tools/tiff ...|libtiff-dev|4.5.0-6||
-|CRITICAL|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|libtiff 4.5.0 is vulnerable to Buffer Overflow in uv_encode() when lib ...|libtiff-dev|4.5.0-6||
-|CRITICAL|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|libtiff 4.5.0 is vulnerable to Buffer Overflow via /libtiff/tools/tiff ...|libtiff6|4.5.0-6||
-|CRITICAL|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|libtiff 4.5.0 is vulnerable to Buffer Overflow in uv_encode() when lib ...|libtiff6|4.5.0-6||
-|CRITICAL|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|libtiff 4.5.0 is vulnerable to Buffer Overflow via /libtiff/tools/tiff ...|libtiffxx6|4.5.0-6||
-|CRITICAL|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|libtiff 4.5.0 is vulnerable to Buffer Overflow in uv_encode() when lib ...|libtiffxx6|4.5.0-6||
+|CRITICAL|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiff-dev|4.5.0-6||
+|CRITICAL|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|Buffer Overflow in uv_encode()|libtiff-dev|4.5.0-6||
+|CRITICAL|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiff6|4.5.0-6||
+|CRITICAL|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|Buffer Overflow in uv_encode()|libtiff6|4.5.0-6||
+|CRITICAL|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiffxx6|4.5.0-6||
+|CRITICAL|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|Buffer Overflow in uv_encode()|libtiffxx6|4.5.0-6||
 |CRITICAL|[CVE-2023-32250](https://nvd.nist.gov/vuln/detail/CVE-2023-32250)|session race condition remote code execution vulnerability|linux-libc-dev|6.1.27-1|6.1.37-1|
 |CRITICAL|[CVE-2023-32254](https://nvd.nist.gov/vuln/detail/CVE-2023-32254)|tree connection race condition remote code execution vulnerability|linux-libc-dev|6.1.27-1|6.1.37-1|
 |CRITICAL|[CVE-2023-28531](https://nvd.nist.gov/vuln/detail/CVE-2023-28531)|openssh: smartcard keys to ssh-agent without the intended per-hop destination constraints.|openssh-client|1:9.2p1-2||
@@ -67,6 +67,7 @@
 |HIGH|[CVE-2023-2156](https://nvd.nist.gov/vuln/detail/CVE-2023-2156)|IPv6 RPL protocol reachable assertion leads to DoS|linux-libc-dev|6.1.27-1|6.1.37-1|
 |HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)|out-of-bounds write caused by unclear skb->cb|linux-libc-dev|6.1.27-1|6.1.37-1|
+|HIGH|[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)|use-after-free in nft_chain_lookup_byid()|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-32247](https://nvd.nist.gov/vuln/detail/CVE-2023-32247)|session setup memory exhaustion denial-of-service vulnerability|linux-libc-dev|6.1.27-1|6.1.37-1|
 |HIGH|[CVE-2023-32248](https://nvd.nist.gov/vuln/detail/CVE-2023-32248)|tree connection NULL pointer dereference denial-of-service vulnerability|linux-libc-dev|6.1.27-1|6.1.37-1|
 |HIGH|[CVE-2023-32252](https://nvd.nist.gov/vuln/detail/CVE-2023-32252)|session NULL pointer dereference denial-of-service vulnerability|linux-libc-dev|6.1.27-1|6.1.37-1|
@@ -76,6 +77,7 @@
 |HIGH|[CVE-2023-3269](https://nvd.nist.gov/vuln/detail/CVE-2023-3269)|distros-[DirtyVMA] Privilege escalation via non-RCU-protected VMA traversal|linux-libc-dev|6.1.27-1|6.1.37-1|
 |HIGH|[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)|UAF in nftables when nft_set_lookup_global triggered after handling named and anonymous sets in batc|linux-libc-dev|6.1.27-1|6.1.37-1|
 |HIGH|[CVE-2023-3397](https://nvd.nist.gov/vuln/detail/CVE-2023-3397)|slab-use-after-free Write in txEnd due to race condition|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)|stack-out-of-bounds-read in nft_byteorder_eval()|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|out-of-bounds write in fl_set_geneve_opt()|linux-libc-dev|6.1.27-1|6.1.37-1|
 |HIGH|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
@@ -745,9 +747,7 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |UNKNOWN|[CVE-2023-21255](https://nvd.nist.gov/vuln/detail/CVE-2023-21255)|[binder: fix UAF caused by faulty buffer cleanup]|linux-libc-dev|6.1.27-1|6.1.37-1|
-|UNKNOWN|[CVE-2023-31248](https://nvd.nist.gov/vuln/detail/CVE-2023-31248)|Linux Kernel nftables Use-After-Free Local Privilege Escalation Vulner ...|linux-libc-dev|6.1.27-1||
-|UNKNOWN|[CVE-2023-35001](https://nvd.nist.gov/vuln/detail/CVE-2023-35001)|Linux Kernel nftables Out-Of-Bounds Read/Write Vulnerability; nft_byte ...|linux-libc-dev|6.1.27-1||
 |UNKNOWN|[CVE-2023-37453](https://nvd.nist.gov/vuln/detail/CVE-2023-37453)|An issue was discovered in the USB subsystem in the Linux kernel throu ...|linux-libc-dev|6.1.27-1||
 |UNKNOWN|[CVE-2023-37454](https://nvd.nist.gov/vuln/detail/CVE-2023-37454)|An issue was discovered in the Linux kernel through 6.4.2. A crafted U ...|linux-libc-dev|6.1.27-1||
 ***
-Date: 2023-07-10
+Date: 2023-07-11

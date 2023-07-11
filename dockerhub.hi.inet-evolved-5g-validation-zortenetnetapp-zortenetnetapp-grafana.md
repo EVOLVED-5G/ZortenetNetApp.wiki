@@ -327,4 +327,4 @@
 |LOW|[CVE-2020-8912](https://nvd.nist.gov/vuln/detail/CVE-2020-8912)|aws-sdk-go: In-band key negotiation issue in AWS S3 Crypto SDK for golang|github.com/aws/aws-sdk-go|v1.40.11||
 |LOW|[CVE-2020-8912](https://nvd.nist.gov/vuln/detail/CVE-2020-8912)|aws-sdk-go: In-band key negotiation issue in AWS S3 Crypto SDK for golang|github.com/aws/aws-sdk-go|v1.40.11||
 ***
-Date: 2023-07-10
+Date: 2023-07-11
