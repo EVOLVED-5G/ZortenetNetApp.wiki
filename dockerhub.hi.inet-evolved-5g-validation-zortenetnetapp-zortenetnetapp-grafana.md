@@ -7,9 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 1 |
-| HIGH | 29 |
-| MEDIUM | 182 |
-| LOW | 97 |
+| HIGH | 24 |
+| MEDIUM | 178 |
+| LOW | 95 |
 
 ***
 
@@ -26,27 +26,22 @@
 |HIGH|[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)|Infinite loop in BN_mod_sqrt() reachable when parsing certificates|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.12|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
 |HIGH|[CVE-2022-21698](https://nvd.nist.gov/vuln/detail/CVE-2022-21698)|Denial of service using InstrumentHandlerCounter|github.com/prometheus/client_golang|v1.11.0|1.11.1|
-|HIGH|[CVE-2021-43565](https://nvd.nist.gov/vuln/detail/CVE-2021-43565)|golang.org/x/crypto: empty plaintext packet causes panic|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20211202192323-5770296d904e|
+|HIGH|[CVE-2021-43565](https://nvd.nist.gov/vuln/detail/CVE-2021-43565)|empty plaintext packet causes panic|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20211202192323-5770296d904e|
 |HIGH|[CVE-2022-27191](https://nvd.nist.gov/vuln/detail/CVE-2022-27191)|crash in a golang.org/x/crypto/ssh server|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20220314234659-1baeb1ce4c0b|
-|HIGH|[CVE-2021-44716](https://nvd.nist.gov/vuln/detail/CVE-2021-44716)|golang: net/http: limit growth of header canonicalization cache|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.0.0-20211209124913-491a49abca63|
 |HIGH|[CVE-2022-27664](https://nvd.nist.gov/vuln/detail/CVE-2022-27664)|handle server errors after sending GOAWAY|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.0.0-20220906165146-f3363e06e74c|
 |HIGH|[CVE-2022-41723](https://nvd.nist.gov/vuln/detail/CVE-2022-41723)|avoid quadratic complexity in HPACK decoding|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.7.0|
 |HIGH|[CVE-2021-38561](https://nvd.nist.gov/vuln/detail/CVE-2021-38561)|out-of-bounds read in golang.org/x/text/language leads to DoS|golang.org/x/text|v0.3.6|0.3.7|
 |HIGH|[CVE-2022-32149](https://nvd.nist.gov/vuln/detail/CVE-2022-32149)|ParseAcceptLanguage takes a long time to parse complex tags|golang.org/x/text|v0.3.6|0.3.8|
-|HIGH|[CVE-2022-28948](https://nvd.nist.gov/vuln/detail/CVE-2022-28948)|crash when attempting to deserialize invalid input|gopkg.in/yaml.v3|v3.0.0-20210107192922-496545a6307b|3.0.0-20220521103104-8f96da9f5d5e|
 |HIGH|[CVE-2023-28119](https://nvd.nist.gov/vuln/detail/CVE-2023-28119)|crewjam/saml: Denial Of Service Via Deflate Decompression Bomb|github.com/crewjam/saml|v0.4.6-0.20201227203850-bca570abb2ce|0.4.13|
 |HIGH|[CVE-2022-21698](https://nvd.nist.gov/vuln/detail/CVE-2022-21698)|Denial of service using InstrumentHandlerCounter|github.com/prometheus/client_golang|v1.11.0|1.11.1|
 |HIGH|[CVE-2020-7711](https://nvd.nist.gov/vuln/detail/CVE-2020-7711)|goxmldsig:  sending malformed XML signatures could result in a crash|github.com/russellhaering/goxmldsig|v1.1.0|1.1.1|
-|HIGH|[CVE-2020-7731](https://nvd.nist.gov/vuln/detail/CVE-2020-7731)|gosaml2 is vulnerable to NULL Pointer Dereference|github.com/russellhaering/goxmldsig|v1.1.0|1.1.1|
 |HIGH|[GHSA-gq5r-cc4w-g8xf](https://nvd.nist.gov/vuln/detail/GHSA-gq5r-cc4w-g8xf)|gosaml2 is vulnerable to NULL Pointer Dereference|github.com/russellhaering/goxmldsig|v1.1.0|1.1.1|
-|HIGH|[CVE-2021-43565](https://nvd.nist.gov/vuln/detail/CVE-2021-43565)|golang.org/x/crypto: empty plaintext packet causes panic|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20211202192323-5770296d904e|
+|HIGH|[CVE-2021-43565](https://nvd.nist.gov/vuln/detail/CVE-2021-43565)|empty plaintext packet causes panic|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20211202192323-5770296d904e|
 |HIGH|[CVE-2022-27191](https://nvd.nist.gov/vuln/detail/CVE-2022-27191)|crash in a golang.org/x/crypto/ssh server|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20220314234659-1baeb1ce4c0b|
-|HIGH|[CVE-2021-44716](https://nvd.nist.gov/vuln/detail/CVE-2021-44716)|golang: net/http: limit growth of header canonicalization cache|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.0.0-20211209124913-491a49abca63|
 |HIGH|[CVE-2022-27664](https://nvd.nist.gov/vuln/detail/CVE-2022-27664)|handle server errors after sending GOAWAY|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.0.0-20220906165146-f3363e06e74c|
 |HIGH|[CVE-2022-41723](https://nvd.nist.gov/vuln/detail/CVE-2022-41723)|avoid quadratic complexity in HPACK decoding|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.7.0|
 |HIGH|[CVE-2021-38561](https://nvd.nist.gov/vuln/detail/CVE-2021-38561)|out-of-bounds read in golang.org/x/text/language leads to DoS|golang.org/x/text|v0.3.6|0.3.7|
 |HIGH|[CVE-2022-32149](https://nvd.nist.gov/vuln/detail/CVE-2022-32149)|ParseAcceptLanguage takes a long time to parse complex tags|golang.org/x/text|v0.3.6|0.3.8|
-|HIGH|[CVE-2022-28948](https://nvd.nist.gov/vuln/detail/CVE-2022-28948)|crash when attempting to deserialize invalid input|gopkg.in/yaml.v3|v3.0.0-20210107192922-496545a6307b|3.0.0-20220521103104-8f96da9f5d5e|
 |MEDIUM|[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)|util-linux: Unauthorized unmount of FUSE filesystems belonging to users with similar uid|bsdutils|1:2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)|util-linux: Unauthorized unmount of filesystems in libmount|bsdutils|1:2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|untrusted root certificates|ca-certificates|20210119~20.04.2|20211016ubuntu0.20.04.1|
@@ -219,15 +214,11 @@
 |MEDIUM|[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)|util-linux: Unauthorized unmount of filesystems in libmount|util-linux|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)|A flaw found in zlib when compressing (not decompressing) certain inputs|zlib1g|1:1.2.11.dfsg-2ubuntu1.2|1:1.2.11.dfsg-2ubuntu1.3|
 |MEDIUM|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header extra fie|zlib1g|1:1.2.11.dfsg-2ubuntu1.2|1:1.2.11.dfsg-2ubuntu1.5|
-|MEDIUM|[CVE-2020-8911](https://nvd.nist.gov/vuln/detail/CVE-2020-8911)|aws/aws-sdk-go: CBC padding oracle issue in AWS S3 Crypto SDK for golang|github.com/aws/aws-sdk-go|v1.40.11||
-|MEDIUM|[CVE-2022-46146](https://nvd.nist.gov/vuln/detail/CVE-2022-46146)|authentication bypass via cache poisoning|github.com/prometheus/exporter-toolkit|v0.6.1|0.7.2, 0.8.2|
-|MEDIUM|[CVE-2022-41717](https://nvd.nist.gov/vuln/detail/CVE-2022-41717)|excessive memory growth in a Go server accepting HTTP/2 requests|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.4.0|
+|MEDIUM|[CVE-2022-46146](https://nvd.nist.gov/vuln/detail/CVE-2022-46146)|authentication bypass via cache poisoning|github.com/prometheus/exporter-toolkit|v0.6.1|0.8.2, 0.7.3|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210806184541-e5e7981a1069|0.0.0-20220412211240-33da011f77ad|
-|MEDIUM|[CVE-2020-8911](https://nvd.nist.gov/vuln/detail/CVE-2020-8911)|aws/aws-sdk-go: CBC padding oracle issue in AWS S3 Crypto SDK for golang|github.com/aws/aws-sdk-go|v1.40.11||
 |MEDIUM|[CVE-2021-36157](https://nvd.nist.gov/vuln/detail/CVE-2021-36157)|Grafana Cortex directory traversal|github.com/cortexproject/cortex|v1.8.2-0.20210428155238-d382e1d80eaf||
 |MEDIUM|[CVE-2021-36156](https://nvd.nist.gov/vuln/detail/CVE-2021-36156)|Path traversal in Grafana Loki|github.com/grafana/loki|v1.6.2-0.20210520072447-15d417efe103|2.3.0|
-|MEDIUM|[CVE-2022-46146](https://nvd.nist.gov/vuln/detail/CVE-2022-46146)|authentication bypass via cache poisoning|github.com/prometheus/exporter-toolkit|v0.6.1|0.7.2, 0.8.2|
-|MEDIUM|[CVE-2022-41717](https://nvd.nist.gov/vuln/detail/CVE-2022-41717)|excessive memory growth in a Go server accepting HTTP/2 requests|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.4.0|
+|MEDIUM|[CVE-2022-46146](https://nvd.nist.gov/vuln/detail/CVE-2022-46146)|authentication bypass via cache poisoning|github.com/prometheus/exporter-toolkit|v0.6.1|0.8.2, 0.7.3|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210806184541-e5e7981a1069|0.0.0-20220412211240-33da011f77ad|
 |LOW|[CVE-2019-18276](https://nvd.nist.gov/vuln/detail/CVE-2019-18276)|bash: when effective UID is not equal to its real UID the saved UID is not dropped|bash|5.0-6ubuntu1.1|5.0-6ubuntu1.2|
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.30-3ubuntu2||
@@ -239,8 +230,8 @@
 |LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|SFTP path ~ resolving discrepancy|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|SSH connection too eager reuse still|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
-|LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|curl|7.68.0-1ubuntu2.7||
-|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|curl|7.68.0-1ubuntu2.7||
+|LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
+|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
 |LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpgv|2.2.19-3ubuntu2.1||
 |LOW|[CVE-2021-3671](https://nvd.nist.gov/vuln/detail/CVE-2021-3671)|samba: Null pointer dereference on missing sname in TGS-REQ|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
 |LOW|[CVE-2016-10228](https://nvd.nist.gov/vuln/detail/CVE-2016-10228)|glibc: iconv program can hang when invoked with the -c option|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
@@ -273,8 +264,8 @@
 |LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|SFTP path ~ resolving discrepancy|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|SSH connection too eager reuse still|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
-|LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|libcurl4|7.68.0-1ubuntu2.7||
-|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|libcurl4|7.68.0-1ubuntu2.7||
+|LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
+|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
 |LOW|[CVE-2021-43618](https://nvd.nist.gov/vuln/detail/CVE-2021-43618)|Integer overflow and resultant buffer overflow via crafted input|libgmp10|2:6.2.0+dfsg-4|2:6.2.0+dfsg-4ubuntu0.1|
 |LOW|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|Null pointer dereference in MD_UPDATE|libgnutls30|3.6.13-2ubuntu1.6|3.6.13-2ubuntu1.7|
 |LOW|[CVE-2021-3671](https://nvd.nist.gov/vuln/detail/CVE-2021-3671)|samba: Null pointer dereference on missing sname in TGS-REQ|libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
@@ -324,7 +315,5 @@
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.8.1-1ubuntu5.20.04.1||
 |LOW|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|passwd|1:4.8.1-1ubuntu5.20.04.1||
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.30+dfsg-7ubuntu0.20.04.1|1.30+dfsg-7ubuntu0.20.04.2|
-|LOW|[CVE-2020-8912](https://nvd.nist.gov/vuln/detail/CVE-2020-8912)|aws-sdk-go: In-band key negotiation issue in AWS S3 Crypto SDK for golang|github.com/aws/aws-sdk-go|v1.40.11||
-|LOW|[CVE-2020-8912](https://nvd.nist.gov/vuln/detail/CVE-2020-8912)|aws-sdk-go: In-band key negotiation issue in AWS S3 Crypto SDK for golang|github.com/aws/aws-sdk-go|v1.40.11||
 ***
-Date: 2023-07-11
+Date: 2023-07-24
