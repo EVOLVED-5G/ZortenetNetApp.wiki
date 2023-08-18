@@ -7,8 +7,8 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 10 |
-| HIGH | 90 |
-| MEDIUM | 201 |
+| HIGH | 86 |
+| MEDIUM | 205 |
 | LOW | 506 |
 | UNKNOWN | 1 |
 
@@ -28,7 +28,6 @@
 |CRITICAL|[CVE-2023-28531](https://nvd.nist.gov/vuln/detail/CVE-2023-28531)|openssh: smartcard keys to ssh-agent without the intended per-hop destination constraints.|openssh-client|1:9.2p1-2||
 |CRITICAL|[CVE-2023-38408](https://nvd.nist.gov/vuln/detail/CVE-2023-38408)|Remote code execution in ssh-agent PKCS#11 support|openssh-client|1:9.2p1-2||
 |CRITICAL|[CVE-2023-37920](https://nvd.nist.gov/vuln/detail/CVE-2023-37920)|Removal of e-Tugra root certificate|certifi|2021.10.8|2023.7.22|
-|HIGH|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|gir1.2-rsvg-2.0|2.54.5+dfsg-1||
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git|1:2.39.2-1.1||
 |HIGH|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)|arbitrary configuration injection when renaming or deleting a section from a configuration file|git|1:2.39.2-1.1||
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git-man|1:2.39.2-1.1||
@@ -69,9 +68,6 @@
 |HIGH|[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)|extension script @substitutions@ within quoting allow SQL injection|libpq5|15.3-0+deb12u1||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|libpython3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|libpython3.11-stdlib|3.11.2-6||
-|HIGH|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-2|2.54.5+dfsg-1||
-|HIGH|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-common|2.54.5+dfsg-1||
-|HIGH|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-dev|2.54.5+dfsg-1||
 |HIGH|[CVE-2022-2309](https://nvd.nist.gov/vuln/detail/CVE-2022-2309)|lxml: NULL Pointer Dereference in lxml|libxml2|2.9.14+dfsg-1.2|2.9.14+dfsg-1.3~deb12u1|
 |HIGH|[CVE-2022-2309](https://nvd.nist.gov/vuln/detail/CVE-2022-2309)|lxml: NULL Pointer Dereference in lxml|libxml2-dev|2.9.14+dfsg-1.2|2.9.14+dfsg-1.3~deb12u1|
 |HIGH|[CVE-2013-7445](https://nvd.nist.gov/vuln/detail/CVE-2013-7445)|kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects|linux-libc-dev|6.1.27-1||
@@ -119,6 +115,7 @@
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
 |HIGH|[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)|remote attackers can cause  denial of service via attacker controlled input to wheel cli|wheel|0.36.2|0.38.1|
 |MEDIUM|[CVE-2023-32001](https://nvd.nist.gov/vuln/detail/CVE-2023-32001)|fopen race condition|curl|7.88.1-10|7.88.1-10+deb12u1|
+|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|gir1.2-rsvg-2.0|2.54.5+dfsg-1||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|imagemagick|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|imagemagick|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick|8:6.9.11.60+dfsg-1.6||
@@ -244,6 +241,9 @@
 |MEDIUM|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|ps buffer overflow|libproc2-0|2:4.0.2-3||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-stdlib|3.11.2-6||
+|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-2|2.54.5+dfsg-1||
+|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-common|2.54.5+dfsg-1||
+|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-dev|2.54.5+dfsg-1||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|libssl-dev|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|libssl-dev|3.0.9-1||
 |MEDIUM|[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)|Excessive time spent checking DH q parameter value|libssl-dev|3.0.9-1||
@@ -827,4 +827,4 @@
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
 |UNKNOWN|[CVE-2023-21264](https://nvd.nist.gov/vuln/detail/CVE-2023-21264)|In multiple functions of mem_protect.c, there is a possible way to acc ...|linux-libc-dev|6.1.27-1||
 ***
-Date: 2023-08-17
+Date: 2023-08-18
