@@ -63,7 +63,7 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|krb5-locales|1.17-6ubuntu4.1||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|krb5-locales|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3116](https://nvd.nist.gov/vuln/detail/CVE-2022-3116)||libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
@@ -93,7 +93,7 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libgssapi-krb5-2|1.17-6ubuntu4.1||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libgssapi-krb5-2|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3116](https://nvd.nist.gov/vuln/detail/CVE-2022-3116)||libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
@@ -132,7 +132,7 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libk5crypto3|1.17-6ubuntu4.1||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libk5crypto3|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libkrb5-26-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3116](https://nvd.nist.gov/vuln/detail/CVE-2022-3116)||libkrb5-26-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libkrb5-26-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
@@ -143,11 +143,11 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libkrb5-3|1.17-6ubuntu4.1||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5-3|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libkrb5support0|1.17-6ubuntu4.1||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5support0|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2022-29155](https://nvd.nist.gov/vuln/detail/CVE-2022-29155)|openldap: OpenLDAP SQL injection|libldap-2.4-2|2.4.49+dfsg-2ubuntu1.8|2.4.49+dfsg-2ubuntu1.9|
 |MEDIUM|[CVE-2022-29155](https://nvd.nist.gov/vuln/detail/CVE-2022-29155)|openldap: OpenLDAP SQL injection|libldap-common|2.4.49+dfsg-2ubuntu1.8|2.4.49+dfsg-2ubuntu1.9|
 |MEDIUM|[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)|arbitrary-file-write vulnerability|liblzma5|5.2.4-1ubuntu1|5.2.4-1ubuntu1.1|
@@ -317,4 +317,4 @@
 |LOW|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|passwd|1:4.8.1-1ubuntu5.20.04.1||
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.30+dfsg-7ubuntu0.20.04.1|1.30+dfsg-7ubuntu0.20.04.2|
 ***
-Date: 2023-08-18
+Date: 2023-08-28

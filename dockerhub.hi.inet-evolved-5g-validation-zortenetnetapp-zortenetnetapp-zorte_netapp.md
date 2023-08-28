@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 65 |
-| MEDIUM | 195 |
-| LOW | 498 |
-| UNKNOWN | 1 |
+| HIGH | 53 |
+| MEDIUM | 190 |
+| LOW | 509 |
+| UNKNOWN | 14 |
 
 ***
 
@@ -26,34 +26,21 @@
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git-man|1:2.39.2-1.1||
 |HIGH|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)|arbitrary configuration injection when renaming or deleting a section from a configuration file|git-man|1:2.39.2-1.1||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|imagemagick|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2023-27103](https://nvd.nist.gov/vuln/detail/CVE-2023-27103)|Libde265 v1.0.11 was discovered to contain a heap buffer overflow via  ...|libde265-0|1.0.11-1||
 |HIGH|[CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193)|allows attackers to trigger O(n^2) growth via consecutive marks|libharfbuzz0b|6.0.0+dfsg-3||
 |HIGH|[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)|null pointer dereference in  ber_memalloc_x  function|libldap-2.5-0|2.5.13+dfsg-5||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
-|HIGH|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7|2.5.0-2||
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7-dev|2.5.0-2||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|libperl5.36|5.36.0-7||
@@ -67,6 +54,7 @@
 |HIGH|[CVE-2021-3847](https://nvd.nist.gov/vuln/detail/CVE-2021-3847)|low-privileged user privileges escalation|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2021-3864](https://nvd.nist.gov/vuln/detail/CVE-2021-3864)|descendant's dumpable setting with certain SUID binaries|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-1194](https://nvd.nist.gov/vuln/detail/CVE-2023-1194)|use-after-free in parse_lease_state()|linux-libc-dev|6.1.38-4||
+|HIGH|[CVE-2023-20588](https://nvd.nist.gov/vuln/detail/CVE-2023-20588)|division-by-zero may resulting in loss of confidentiality|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-3397](https://nvd.nist.gov/vuln/detail/CVE-2023-3397)|slab-use-after-free Write in txEnd due to race condition|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.38-4||
@@ -74,6 +62,7 @@
 |HIGH|[CVE-2023-3640](https://nvd.nist.gov/vuln/detail/CVE-2023-3640)|a per-cpu entry area leak was identified through the init_cea_offsets function when prefetchnta and |linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)|cls_fw component can be exploited as result of failure in tcf_change_indev function|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)|improper element removal in function nft_pipapo_remove when insert an element without a NFT_SET_EXT_|linux-libc-dev|6.1.38-4||
+|HIGH|[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)|use-after-free in l2cap_sock_release in net/bluetooth/l2cap_sock.c|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)|cls_fw, cls_u32 and cls_route|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)|nf_tables_newrule when adding a rule with NFTA_RULE_CHAIN_ID leads to use-after-free|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
@@ -83,10 +72,9 @@
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|untrusted root certificates|certifi|2021.10.8|2022.12.7|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
-|HIGH|[CVE-2023-38325](https://nvd.nist.gov/vuln/detail/CVE-2023-38325)|SSH certificate encoding/parsing incompatibility with OpenSSH|cryptography|38.0.4|41.0.2|
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
 |HIGH|[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)|remote attackers can cause  denial of service via attacker controlled input to wheel cli|wheel|0.36.2|0.38.1|
-|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|gir1.2-rsvg-2.0|2.54.5+dfsg-1||
+|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|gir1.2-rsvg-2.0|2.54.5+dfsg-1|2.54.7+dfsg-1~deb12u1|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|imagemagick|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|imagemagick|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick|8:6.9.11.60+dfsg-1.6||
@@ -111,19 +99,19 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|krb5-multidev|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|krb5-multidev|1.20.1-2||
 |MEDIUM|[CVE-2023-32570](https://nvd.nist.gov/vuln/detail/CVE-2023-32570)|VideoLAN dav1d before 1.2.0 has a thread_task.c race condition that ca ...|libdav1d6|1.0.0-2||
 |MEDIUM|[CVE-2023-27102](https://nvd.nist.gov/vuln/detail/CVE-2023-27102)|Libde265 v1.0.11 was discovered to contain a segmentation violation vi ...|libde265-0|1.0.11-1||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libgssapi-krb5-2|1.20.1-2||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libgssrpc4|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libgssapi-krb5-2|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libgssrpc4|1.20.1-2||
 |MEDIUM|[CVE-2023-29659](https://nvd.nist.gov/vuln/detail/CVE-2023-29659)|A Segmentation fault caused by a floating point exception exists in li ...|libheif1|1.15.1-1||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libk5crypto3|1.20.1-2||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libkadm5clnt-mit12|1.20.1-2||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libkadm5srv-mit12|1.20.1-2||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libkdb5-10|1.20.1-2||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libkrb5-3|1.20.1-2||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libkrb5-dev|1.20.1-2||
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|lib/kadm5/kadm_rpc_xdr.c in MIT Kerberos 5 (aka krb5) before 1.20.2 an ...|libkrb5support0|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libk5crypto3|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkadm5clnt-mit12|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkadm5srv-mit12|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkdb5-10|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5-3|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5-dev|1.20.1-2||
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5support0|1.20.1-2||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
@@ -206,12 +194,14 @@
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-37769](https://nvd.nist.gov/vuln/detail/CVE-2023-37769)|stress-test master commit e4c878 was discovered to contain a FPE vulne ...|libpixman-1-0|0.42.2-1||
 |MEDIUM|[CVE-2023-37769](https://nvd.nist.gov/vuln/detail/CVE-2023-37769)|stress-test master commit e4c878 was discovered to contain a FPE vulne ...|libpixman-1-dev|0.42.2-1||
+|MEDIUM|[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)|MERGE fails to enforce UPDATE or SELECT row security policies|libpq-dev|15.3-0+deb12u1||
+|MEDIUM|[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)|MERGE fails to enforce UPDATE or SELECT row security policies|libpq5|15.3-0+deb12u1||
 |MEDIUM|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|ps buffer overflow|libproc2-0|2:4.0.2-3||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-stdlib|3.11.2-6||
-|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-2|2.54.5+dfsg-1||
-|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-common|2.54.5+dfsg-1||
-|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-dev|2.54.5+dfsg-1||
+|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-2|2.54.5+dfsg-1|2.54.7+dfsg-1~deb12u1|
+|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-common|2.54.5+dfsg-1|2.54.7+dfsg-1~deb12u1|
+|MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-dev|2.54.5+dfsg-1|2.54.7+dfsg-1~deb12u1|
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|libssl-dev|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|libssl-dev|3.0.9-1||
 |MEDIUM|[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)|Excessive time spent checking DH q parameter value|libssl-dev|3.0.9-1||
@@ -224,24 +214,18 @@
 |MEDIUM|[CVE-2023-2908](https://nvd.nist.gov/vuln/detail/CVE-2023-2908)|null pointer dereference in tif_dir.c|libtiff-dev|4.5.0-6||
 |MEDIUM|[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)|null pointer dereference in TIFFClose()|libtiff-dev|4.5.0-6||
 |MEDIUM|[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)|segmentation fault in Fax3Encode in libtiff/tif_fax3.c|libtiff-dev|4.5.0-6||
-|MEDIUM|[CVE-2023-38288](https://nvd.nist.gov/vuln/detail/CVE-2023-38288)|potential integer overflow in raw2tiff.c|libtiff-dev|4.5.0-6||
-|MEDIUM|[CVE-2023-38289](https://nvd.nist.gov/vuln/detail/CVE-2023-38289)|integer overflow in tiffcp.c|libtiff-dev|4.5.0-6||
 |MEDIUM|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-26965](https://nvd.nist.gov/vuln/detail/CVE-2023-26965)|heap-based use after free via a crafted TIFF image in loadImage() in tiffcrop.c|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|Buffer Overflow in uv_encode()|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-2908](https://nvd.nist.gov/vuln/detail/CVE-2023-2908)|null pointer dereference in tif_dir.c|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)|null pointer dereference in TIFFClose()|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)|segmentation fault in Fax3Encode in libtiff/tif_fax3.c|libtiff6|4.5.0-6||
-|MEDIUM|[CVE-2023-38288](https://nvd.nist.gov/vuln/detail/CVE-2023-38288)|potential integer overflow in raw2tiff.c|libtiff6|4.5.0-6||
-|MEDIUM|[CVE-2023-38289](https://nvd.nist.gov/vuln/detail/CVE-2023-38289)|integer overflow in tiffcp.c|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-26965](https://nvd.nist.gov/vuln/detail/CVE-2023-26965)|heap-based use after free via a crafted TIFF image in loadImage() in tiffcrop.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|Buffer Overflow in uv_encode()|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-2908](https://nvd.nist.gov/vuln/detail/CVE-2023-2908)|null pointer dereference in tif_dir.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)|null pointer dereference in TIFFClose()|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)|segmentation fault in Fax3Encode in libtiff/tif_fax3.c|libtiffxx6|4.5.0-6||
-|MEDIUM|[CVE-2023-38288](https://nvd.nist.gov/vuln/detail/CVE-2023-38288)|potential integer overflow in raw2tiff.c|libtiffxx6|4.5.0-6||
-|MEDIUM|[CVE-2023-38289](https://nvd.nist.gov/vuln/detail/CVE-2023-38289)|integer overflow in tiffcp.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2019-15213](https://nvd.nist.gov/vuln/detail/CVE-2019-15213)|kernel: use-after-free caused by malicious USB device in drivers/media/usb/dvb-usb/dvb-usb-init.c|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2019-16089](https://nvd.nist.gov/vuln/detail/CVE-2019-16089)|Improper return check in nbd_genl_status function in drivers/block/nbd.c|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2019-20794](https://nvd.nist.gov/vuln/detail/CVE-2019-20794)|task processes not being properly ended could lead to resource exhaustion|linux-libc-dev|6.1.38-4||
@@ -253,7 +237,7 @@
 |MEDIUM|[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)|use-after-free in smb2_is_status_io_timeout()|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-1193](https://nvd.nist.gov/vuln/detail/CVE-2023-1193)|use-after-free in setup_async_work()|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)|hash collisions in the IPv6 connection lookup table|linux-libc-dev|6.1.38-4||
-|MEDIUM|[CVE-2023-20588](https://nvd.nist.gov/vuln/detail/CVE-2023-20588)|division-by-zero may resulting in loss of confidentiality|linux-libc-dev|6.1.38-4||
+|MEDIUM|[CVE-2023-21264](https://nvd.nist.gov/vuln/detail/CVE-2023-21264)|In multiple functions of mem_protect.c, there is a possible way to acc ...|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-23005](https://nvd.nist.gov/vuln/detail/CVE-2023-23005)|kernel: incorrect check for error case in the memory_tier_init|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-2430](https://nvd.nist.gov/vuln/detail/CVE-2023-2430)|missing lock in io_uring/msg_ring.c for IOPOLL in io_uring cause denial of service|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-2898](https://nvd.nist.gov/vuln/detail/CVE-2023-2898)|A null-ptr-deref bug in f2fs_write_end_io in fs/f2fs/data.c|linux-libc-dev|6.1.38-4||
@@ -266,7 +250,6 @@
 |MEDIUM|[CVE-2023-3773](https://nvd.nist.gov/vuln/detail/CVE-2023-3773)|out-of-bounds read of XFRMA_MTIMER_THRESH nlattr|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)|use-after-free in nfc_llcp_find_loca in net/nfc/llcp_core.c|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4010](https://nvd.nist.gov/vuln/detail/CVE-2023-4010)|malformed USB descriptor leads to infinite loop in usb_giveback_urb()|linux-libc-dev|6.1.38-4||
-|MEDIUM|[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)|An issue was discovered in l2cap_sock_release in net/bluetooth/l2cap_s ...|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4132](https://nvd.nist.gov/vuln/detail/CVE-2023-4132)|use-after-free caused by do_submit_urb()|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|use-after-free in ch_flower_stats_cb()|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4155](https://nvd.nist.gov/vuln/detail/CVE-2023-4155)|SEV-ES / SEV-SNP VMGEXIT double fetch vulnerability|linux-libc-dev|6.1.38-4||
@@ -336,6 +319,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|imagemagick|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|imagemagick|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|imagemagick|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
@@ -345,6 +329,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
@@ -354,6 +339,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|krb5-multidev|1.20.1-2||
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|libapt-pkg6.0|2.6.1||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libasan8|12.2.0-14||
@@ -490,6 +476,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
@@ -499,6 +486,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
@@ -508,6 +496,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
@@ -517,6 +506,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
@@ -526,6 +516,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
@@ -535,6 +526,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
@@ -544,6 +536,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
@@ -553,6 +546,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
@@ -562,6 +556,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
@@ -571,6 +566,7 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
+|LOW|[CVE-2023-39978](https://nvd.nist.gov/vuln/detail/CVE-2023-39978)|Draw|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount-dev|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount1|2.38.1-5+b1||
 |LOW|[CVE-2017-14988](https://nvd.nist.gov/vuln/detail/CVE-2017-14988)|OpenEXR: Excessive memory allocation in Header::readfrom|libopenexr-3-1-30|3.1.5-5||
@@ -609,8 +605,6 @@
 |LOW|[CVE-2023-31486](https://nvd.nist.gov/vuln/detail/CVE-2023-31486)|insecure TLS cert default|libperl5.36|5.36.0-7||
 |LOW|[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)|libpng: hardcoded value leads to heap-overflow|libpng-dev|1.6.39-2||
 |LOW|[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)|libpng: hardcoded value leads to heap-overflow|libpng16-16|1.6.39-2||
-|LOW|[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)|MERGE fails to enforce UPDATE or SELECT row security policies|libpq-dev|15.3-0+deb12u1||
-|LOW|[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)|MERGE fails to enforce UPDATE or SELECT row security policies|libpq5|15.3-0+deb12u1||
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|libpython3.11-minimal|3.11.2-6||
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|libpython3.11-stdlib|3.11.2-6||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libquadmath0|12.2.0-14||
@@ -779,6 +773,19 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
-|UNKNOWN|[CVE-2023-21264](https://nvd.nist.gov/vuln/detail/CVE-2023-21264)|In multiple functions of mem_protect.c, there is a possible way to acc ...|linux-libc-dev|6.1.38-4||
+|UNKNOWN|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre-dev|3.5.28-2+b1||
+|UNKNOWN|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre-dev|3.5.28-2+b1||
+|UNKNOWN|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre-text|3.5.28-2||
+|UNKNOWN|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre-text|3.5.28-2||
+|UNKNOWN|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre21|3.5.28-2+b1||
+|UNKNOWN|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre21|3.5.28-2+b1||
+|UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|libpython3.11-minimal|3.11.2-6||
+|UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|libpython3.11-minimal|3.11.2-6||
+|UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|libpython3.11-stdlib|3.11.2-6||
+|UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|libpython3.11-stdlib|3.11.2-6||
+|UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|python3.11|3.11.2-6||
+|UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|python3.11|3.11.2-6||
+|UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|python3.11-minimal|3.11.2-6||
+|UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|python3.11-minimal|3.11.2-6||
 ***
-Date: 2023-08-18
+Date: 2023-08-28
