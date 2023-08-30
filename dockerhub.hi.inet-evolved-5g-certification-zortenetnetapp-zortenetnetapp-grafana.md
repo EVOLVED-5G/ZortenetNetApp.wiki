@@ -7,7 +7,7 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 1 |
-| HIGH | 18 |
+| HIGH | 19 |
 | MEDIUM | 177 |
 | LOW | 95 |
 
@@ -32,6 +32,7 @@
 |HIGH|[CVE-2023-28119](https://nvd.nist.gov/vuln/detail/CVE-2023-28119)|crewjam/saml: Denial Of Service Via Deflate Decompression Bomb|github.com/crewjam/saml|v0.4.6-0.20201227203850-bca570abb2ce|0.4.13|
 |HIGH|[CVE-2022-21698](https://nvd.nist.gov/vuln/detail/CVE-2022-21698)|Denial of service using InstrumentHandlerCounter|github.com/prometheus/client_golang|v1.11.0|1.11.1|
 |HIGH|[CVE-2020-7711](https://nvd.nist.gov/vuln/detail/CVE-2020-7711)|goxmldsig:  sending malformed XML signatures could result in a crash|github.com/russellhaering/goxmldsig|v1.1.0|1.1.1|
+|HIGH|[CVE-2020-7731](https://nvd.nist.gov/vuln/detail/CVE-2020-7731)|github.com/russellhaering/gosaml2 is vulnerable to NULL Pointer Dereference|github.com/russellhaering/goxmldsig|v1.1.0|1.1.1|
 |HIGH|[GHSA-gq5r-cc4w-g8xf](https://nvd.nist.gov/vuln/detail/GHSA-gq5r-cc4w-g8xf)|gosaml2 is vulnerable to NULL Pointer Dereference|github.com/russellhaering/goxmldsig|v1.1.0|1.1.1|
 |HIGH|[CVE-2021-38561](https://nvd.nist.gov/vuln/detail/CVE-2021-38561)|out-of-bounds read in golang.org/x/text/language leads to DoS|golang.org/x/text|v0.3.6|0.3.7|
 |HIGH|[CVE-2022-32149](https://nvd.nist.gov/vuln/detail/CVE-2022-32149)|ParseAcceptLanguage takes a long time to parse complex tags|golang.org/x/text|v0.3.6|0.3.8|
@@ -309,4 +310,4 @@
 |LOW|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|passwd|1:4.8.1-1ubuntu5.20.04.1||
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.30+dfsg-7ubuntu0.20.04.1|1.30+dfsg-7ubuntu0.20.04.2|
 ***
-Date: 2023-08-29
+Date: 2023-08-30

@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 2 |
-| HIGH | 53 |
-| MEDIUM | 197 |
+| HIGH | 54 |
+| MEDIUM | 204 |
 | LOW | 509 |
-| UNKNOWN | 14 |
+| UNKNOWN | 8 |
 
 ***
 
@@ -64,6 +64,7 @@
 |HIGH|[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)|use-after-free in l2cap_sock_release in net/bluetooth/l2cap_sock.c|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)|cls_fw, cls_u32 and cls_route|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)|nf_tables_newrule when adding a rule with NFTA_RULE_CHAIN_ID leads to use-after-free|linux-libc-dev|6.1.38-4||
+|HIGH|[CVE-2023-4563](https://nvd.nist.gov/vuln/detail/CVE-2023-4563)|Use-after-free in nft_verdict_dump due to a race between set GC and transaction|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-base|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-modules-5.36|5.36.0-7||
@@ -101,6 +102,12 @@
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|krb5-multidev|1.20.1-2||
 |MEDIUM|[CVE-2023-32570](https://nvd.nist.gov/vuln/detail/CVE-2023-32570)|VideoLAN dav1d before 1.2.0 has a thread_task.c race condition that ca ...|libdav1d6|1.0.0-2||
 |MEDIUM|[CVE-2023-27102](https://nvd.nist.gov/vuln/detail/CVE-2023-27102)|Libde265 v1.0.11 was discovered to contain a segmentation violation vi ...|libde265-0|1.0.11-1||
+|MEDIUM|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre-dev|3.5.28-2+b1||
+|MEDIUM|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre-dev|3.5.28-2+b1||
+|MEDIUM|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre-text|3.5.28-2||
+|MEDIUM|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre-text|3.5.28-2||
+|MEDIUM|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre21|3.5.28-2+b1||
+|MEDIUM|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre21|3.5.28-2+b1||
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libgssapi-krb5-2|1.20.1-2||
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libgssrpc4|1.20.1-2||
 |MEDIUM|[CVE-2023-29659](https://nvd.nist.gov/vuln/detail/CVE-2023-29659)|A Segmentation fault caused by a floating point exception exists in li ...|libheif1|1.15.1-1||
@@ -260,6 +267,7 @@
 |MEDIUM|[CVE-2023-4155](https://nvd.nist.gov/vuln/detail/CVE-2023-4155)|SEV-ES / SEV-SNP VMGEXIT double fetch vulnerability|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)|correctly initialize socket uid next fix of i_uid to current_fsuid|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4273](https://nvd.nist.gov/vuln/detail/CVE-2023-4273)|stack overflow in exfat_get_uniname_from_ext_entry|linux-libc-dev|6.1.38-4||
+|MEDIUM|[CVE-2023-4569](https://nvd.nist.gov/vuln/detail/CVE-2023-4569)|information leak in nft_set_catchall_flush in net/netfilter/nf_tables_api.c|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)|Excessive time spent checking DH q parameter value|openssl|3.0.9-1||
@@ -779,12 +787,6 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
-|UNKNOWN|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre-dev|3.5.28-2+b1||
-|UNKNOWN|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre-dev|3.5.28-2+b1||
-|UNKNOWN|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre-text|3.5.28-2||
-|UNKNOWN|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre-text|3.5.28-2||
-|UNKNOWN|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre21|3.5.28-2+b1||
-|UNKNOWN|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre21|3.5.28-2+b1||
 |UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|libpython3.11-minimal|3.11.2-6||
 |UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|libpython3.11-minimal|3.11.2-6||
 |UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|libpython3.11-stdlib|3.11.2-6||
@@ -794,4 +796,4 @@
 |UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|python3.11-minimal|3.11.2-6||
 |UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|python3.11-minimal|3.11.2-6||
 ***
-Date: 2023-08-29
+Date: 2023-08-30
