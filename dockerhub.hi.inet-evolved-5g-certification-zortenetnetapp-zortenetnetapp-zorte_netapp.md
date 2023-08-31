@@ -10,7 +10,7 @@
 | HIGH | 54 |
 | MEDIUM | 204 |
 | LOW | 509 |
-| UNKNOWN | 8 |
+| UNKNOWN | 10 |
 
 ***
 
@@ -791,9 +791,11 @@
 |UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|libpython3.11-minimal|3.11.2-6||
 |UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|libpython3.11-stdlib|3.11.2-6||
 |UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|libpython3.11-stdlib|3.11.2-6||
+|UNKNOWN|[CVE-2023-39615](https://nvd.nist.gov/vuln/detail/CVE-2023-39615)|Xmlsoft Libxml2 v2.11.0 was discovered to contain a global buffer over ...|libxml2|2.9.14+dfsg-1.3~deb12u1||
+|UNKNOWN|[CVE-2023-39615](https://nvd.nist.gov/vuln/detail/CVE-2023-39615)|Xmlsoft Libxml2 v2.11.0 was discovered to contain a global buffer over ...|libxml2-dev|2.9.14+dfsg-1.3~deb12u1||
 |UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|python3.11|3.11.2-6||
 |UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|python3.11|3.11.2-6||
 |UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|python3.11-minimal|3.11.2-6||
 |UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|python3.11-minimal|3.11.2-6||
 ***
-Date: 2023-08-30
+Date: 2023-08-31
