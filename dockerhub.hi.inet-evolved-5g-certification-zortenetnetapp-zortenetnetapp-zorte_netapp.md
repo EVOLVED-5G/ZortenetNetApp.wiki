@@ -6,11 +6,10 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 2 |
-| HIGH | 54 |
-| MEDIUM | 204 |
+| CRITICAL | 3 |
+| HIGH | 59 |
+| MEDIUM | 212 |
 | LOW | 509 |
-| UNKNOWN | 10 |
 
 ***
 
@@ -18,6 +17,7 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
+|CRITICAL|[CVE-2023-25775](https://nvd.nist.gov/vuln/detail/CVE-2023-25775)|Improper access control|linux-libc-dev|6.1.38-4||
 |CRITICAL|[CVE-2023-28531](https://nvd.nist.gov/vuln/detail/CVE-2023-28531)|openssh: smartcard keys to ssh-agent without the intended per-hop destination constraints.|openssh-client|1:9.2p1-2||
 |CRITICAL|[CVE-2023-38408](https://nvd.nist.gov/vuln/detail/CVE-2023-38408)|Remote code execution in ssh-agent PKCS#11 support|openssh-client|1:9.2p1-2||
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git|1:2.39.2-1.1||
@@ -27,6 +27,7 @@
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
+|HIGH|[CVE-2023-39616](https://nvd.nist.gov/vuln/detail/CVE-2023-39616)|AOMedia v3.0.0 to v3.5.0 was discovered to contain an invalid read mem ...|libaom3|3.6.0-1||
 |HIGH|[CVE-2023-27103](https://nvd.nist.gov/vuln/detail/CVE-2023-27103)|Libde265 v1.0.11 was discovered to contain a heap buffer overflow via  ...|libde265-0|1.0.11-1||
 |HIGH|[CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193)|allows attackers to trigger O(n^2) growth via consecutive marks|libharfbuzz0b|6.0.0+dfsg-3||
 |HIGH|[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)|null pointer dereference in  ber_memalloc_x  function|libldap-2.5-0|2.5.13+dfsg-5||
@@ -46,7 +47,9 @@
 |HIGH|[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)|extension script @substitutions@ within quoting allow SQL injection|libpq-dev|15.3-0+deb12u1||
 |HIGH|[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)|extension script @substitutions@ within quoting allow SQL injection|libpq5|15.3-0+deb12u1||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|libpython3.11-minimal|3.11.2-6||
+|HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|file path truncation at \0 characters|libpython3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|libpython3.11-stdlib|3.11.2-6||
+|HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|file path truncation at \0 characters|libpython3.11-stdlib|3.11.2-6||
 |HIGH|[CVE-2013-7445](https://nvd.nist.gov/vuln/detail/CVE-2013-7445)|kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2019-19449](https://nvd.nist.gov/vuln/detail/CVE-2019-19449)|kernel: mounting a crafted f2fs filesystem image can lead to slab-out-of-bounds read access in f2fs_|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2019-19814](https://nvd.nist.gov/vuln/detail/CVE-2019-19814)|kernel: out-of-bounds write in __remove_dirty_segment in fs/f2fs/segment.c|linux-libc-dev|6.1.38-4||
@@ -69,7 +72,9 @@
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-base|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-modules-5.36|5.36.0-7||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.11|3.11.2-6||
+|HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|file path truncation at \0 characters|python3.11|3.11.2-6||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.11-minimal|3.11.2-6||
+|HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|file path truncation at \0 characters|python3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2023-37920](https://nvd.nist.gov/vuln/detail/CVE-2023-37920)|Removal of e-Tugra root certificate|certifi|2021.10.8|2023.7.22|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
@@ -204,7 +209,9 @@
 |MEDIUM|[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)|MERGE fails to enforce UPDATE or SELECT row security policies|libpq5|15.3-0+deb12u1||
 |MEDIUM|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|ps buffer overflow|libproc2-0|2:4.0.2-3||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-minimal|3.11.2-6||
+|MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|TLS handshake bypass|libpython3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-stdlib|3.11.2-6||
+|MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|TLS handshake bypass|libpython3.11-stdlib|3.11.2-6||
 |MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-2|2.54.5+dfsg-1|2.54.7+dfsg-1~deb12u1|
 |MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-common|2.54.5+dfsg-1|2.54.7+dfsg-1~deb12u1|
 |MEDIUM|[CVE-2023-38633](https://nvd.nist.gov/vuln/detail/CVE-2023-38633)|Arbitrary file read when xinclude href has special characters|librsvg2-dev|2.54.5+dfsg-1|2.54.7+dfsg-1~deb12u1|
@@ -238,6 +245,8 @@
 |MEDIUM|[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)|segmentation fault in Fax3Encode in libtiff/tif_fax3.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)|integer overflow in tiffcp.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)|potential integer overflow in raw2tiff.c|libtiffxx6|4.5.0-6||
+|MEDIUM|[CVE-2023-39615](https://nvd.nist.gov/vuln/detail/CVE-2023-39615)|crafted xml can cause global buffer overflow|libxml2|2.9.14+dfsg-1.3~deb12u1||
+|MEDIUM|[CVE-2023-39615](https://nvd.nist.gov/vuln/detail/CVE-2023-39615)|crafted xml can cause global buffer overflow|libxml2-dev|2.9.14+dfsg-1.3~deb12u1||
 |MEDIUM|[CVE-2019-15213](https://nvd.nist.gov/vuln/detail/CVE-2019-15213)|kernel: use-after-free caused by malicious USB device in drivers/media/usb/dvb-usb/dvb-usb-init.c|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2019-16089](https://nvd.nist.gov/vuln/detail/CVE-2019-16089)|Improper return check in nbd_genl_status function in drivers/block/nbd.c|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2019-20794](https://nvd.nist.gov/vuln/detail/CVE-2019-20794)|task processes not being properly ended could lead to resource exhaustion|linux-libc-dev|6.1.38-4||
@@ -268,13 +277,17 @@
 |MEDIUM|[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)|correctly initialize socket uid next fix of i_uid to current_fsuid|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4273](https://nvd.nist.gov/vuln/detail/CVE-2023-4273)|stack overflow in exfat_get_uniname_from_ext_entry|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4569](https://nvd.nist.gov/vuln/detail/CVE-2023-4569)|information leak in nft_set_catchall_flush in net/netfilter/nf_tables_api.c|linux-libc-dev|6.1.38-4||
+|MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3817](https://nvd.nist.gov/vuln/detail/CVE-2023-3817)|Excessive time spent checking DH q parameter value|openssl|3.0.9-1||
+|MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|passwd|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|ps buffer overflow|procps|2:4.0.2-3||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11|3.11.2-6||
+|MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|TLS handshake bypass|python3.11|3.11.2-6||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11-minimal|3.11.2-6||
-|MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|wget: authorization header disclosure on redirect|wget|1.21.3-1+b2||
+|MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|TLS handshake bypass|python3.11-minimal|3.11.2-6||
+|MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|authorization header disclosure on redirect|wget|1.21.3-1+b2||
 |MEDIUM|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|untrusted root certificates|certifi|2021.10.8|2022.12.07|
 |MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
 |MEDIUM|[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)|Unintended leak of Proxy-Authorization header|requests|2.26.0|2.31.0|
@@ -787,15 +800,5 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
-|UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|libpython3.11-minimal|3.11.2-6||
-|UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|libpython3.11-minimal|3.11.2-6||
-|UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|libpython3.11-stdlib|3.11.2-6||
-|UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|libpython3.11-stdlib|3.11.2-6||
-|UNKNOWN|[CVE-2023-39615](https://nvd.nist.gov/vuln/detail/CVE-2023-39615)|Xmlsoft Libxml2 v2.11.0 was discovered to contain a global buffer over ...|libxml2|2.9.14+dfsg-1.3~deb12u1||
-|UNKNOWN|[CVE-2023-39615](https://nvd.nist.gov/vuln/detail/CVE-2023-39615)|Xmlsoft Libxml2 v2.11.0 was discovered to contain a global buffer over ...|libxml2-dev|2.9.14+dfsg-1.3~deb12u1||
-|UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|python3.11|3.11.2-6||
-|UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|python3.11|3.11.2-6||
-|UNKNOWN|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|An issue was discovered in Python before 3.8.18, 3.9.x before 3.9.18,  ...|python3.11-minimal|3.11.2-6||
-|UNKNOWN|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|An issue was discovered in Python 3.11 through 3.11.4. If a path conta ...|python3.11-minimal|3.11.2-6||
 ***
-Date: 2023-08-31
+Date: 2023-09-04
