@@ -7,7 +7,7 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 59 |
+| HIGH | 61 |
 | MEDIUM | 212 |
 | LOW | 509 |
 
@@ -63,7 +63,9 @@
 |HIGH|[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)|sch_qfq component can be exploited if in qfq_change_agg function happens qfq_enqueue overhead|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-3640](https://nvd.nist.gov/vuln/detail/CVE-2023-3640)|a per-cpu entry area leak was identified through the init_cea_offsets function when prefetchnta and |linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)|cls_fw component can be exploited as result of failure in tcf_change_indev function|linux-libc-dev|6.1.38-4||
+|HIGH|[CVE-2023-3777](https://nvd.nist.gov/vuln/detail/CVE-2023-3777)|[netfilter: nf_tables: skip bound chain on rule flush]|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)|use-after-free due to improper element removal in nft_pipapo_remove()|linux-libc-dev|6.1.38-4||
+|HIGH|[CVE-2023-4015](https://nvd.nist.gov/vuln/detail/CVE-2023-4015)|[netfilter: nf_tables: skip immediate deactivate in _PREPARE_ERROR]|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)|use-after-free in l2cap_sock_release in net/bluetooth/l2cap_sock.c|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)|cls_fw, cls_u32 and cls_route|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)|nf_tables_newrule when adding a rule with NFTA_RULE_CHAIN_ID leads to use-after-free|linux-libc-dev|6.1.38-4||
@@ -801,4 +803,4 @@
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
 ***
-Date: 2023-09-04
+Date: 2023-09-05
