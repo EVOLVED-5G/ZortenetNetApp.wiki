@@ -7,9 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 61 |
-| MEDIUM | 212 |
+| HIGH | 60 |
+| MEDIUM | 215 |
 | LOW | 509 |
+| UNKNOWN | 4 |
 
 ***
 
@@ -56,6 +57,7 @@
 |HIGH|[CVE-2021-3847](https://nvd.nist.gov/vuln/detail/CVE-2021-3847)|low-privileged user privileges escalation|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2021-3864](https://nvd.nist.gov/vuln/detail/CVE-2021-3864)|descendant's dumpable setting with certain SUID binaries|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-1194](https://nvd.nist.gov/vuln/detail/CVE-2023-1194)|use-after-free in parse_lease_state()|linux-libc-dev|6.1.38-4||
+|HIGH|[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)|Use after free bug in btsdio_remove due to race condition|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-20588](https://nvd.nist.gov/vuln/detail/CVE-2023-20588)|division-by-zero may resulting in loss of confidentiality|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-3397](https://nvd.nist.gov/vuln/detail/CVE-2023-3397)|slab-use-after-free Write in txEnd due to race condition|linux-libc-dev|6.1.38-4||
@@ -63,9 +65,7 @@
 |HIGH|[CVE-2023-3611](https://nvd.nist.gov/vuln/detail/CVE-2023-3611)|sch_qfq component can be exploited if in qfq_change_agg function happens qfq_enqueue overhead|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-3640](https://nvd.nist.gov/vuln/detail/CVE-2023-3640)|a per-cpu entry area leak was identified through the init_cea_offsets function when prefetchnta and |linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-3776](https://nvd.nist.gov/vuln/detail/CVE-2023-3776)|cls_fw component can be exploited as result of failure in tcf_change_indev function|linux-libc-dev|6.1.38-4||
-|HIGH|[CVE-2023-3777](https://nvd.nist.gov/vuln/detail/CVE-2023-3777)|[netfilter: nf_tables: skip bound chain on rule flush]|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4004](https://nvd.nist.gov/vuln/detail/CVE-2023-4004)|use-after-free due to improper element removal in nft_pipapo_remove()|linux-libc-dev|6.1.38-4||
-|HIGH|[CVE-2023-4015](https://nvd.nist.gov/vuln/detail/CVE-2023-4015)|[netfilter: nf_tables: skip immediate deactivate in _PREPARE_ERROR]|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-40283](https://nvd.nist.gov/vuln/detail/CVE-2023-40283)|use-after-free in l2cap_sock_release in net/bluetooth/l2cap_sock.c|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4128](https://nvd.nist.gov/vuln/detail/CVE-2023-4128)|cls_fw, cls_u32 and cls_route|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4147](https://nvd.nist.gov/vuln/detail/CVE-2023-4147)|nf_tables_newrule when adding a rule with NFTA_RULE_CHAIN_ID leads to use-after-free|linux-libc-dev|6.1.38-4||
@@ -271,14 +271,17 @@
 |MEDIUM|[CVE-2023-37454](https://nvd.nist.gov/vuln/detail/CVE-2023-37454)|use-after-free write in udf_close_lvid|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-3772](https://nvd.nist.gov/vuln/detail/CVE-2023-3772)|NULL pointer dereference in xfrm_update_ae_params()|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-3773](https://nvd.nist.gov/vuln/detail/CVE-2023-3773)|out-of-bounds read of XFRMA_MTIMER_THRESH nlattr|linux-libc-dev|6.1.38-4||
+|MEDIUM|[CVE-2023-3777](https://nvd.nist.gov/vuln/detail/CVE-2023-3777)|nf_tables UAF|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-3863](https://nvd.nist.gov/vuln/detail/CVE-2023-3863)|use-after-free in nfc_llcp_find_loca in net/nfc/llcp_core.c|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4010](https://nvd.nist.gov/vuln/detail/CVE-2023-4010)|malformed USB descriptor leads to infinite loop in usb_giveback_urb()|linux-libc-dev|6.1.38-4||
+|MEDIUM|[CVE-2023-4015](https://nvd.nist.gov/vuln/detail/CVE-2023-4015)|nf_tables UAF|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4132](https://nvd.nist.gov/vuln/detail/CVE-2023-4132)|use-after-free caused by do_submit_urb()|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|use-after-free in ch_flower_stats_cb()|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4155](https://nvd.nist.gov/vuln/detail/CVE-2023-4155)|SEV-ES / SEV-SNP VMGEXIT double fetch vulnerability|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)|correctly initialize socket uid next fix of i_uid to current_fsuid|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4273](https://nvd.nist.gov/vuln/detail/CVE-2023-4273)|stack overflow in exfat_get_uniname_from_ext_entry|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4569](https://nvd.nist.gov/vuln/detail/CVE-2023-4569)|information leak in nft_set_catchall_flush in net/netfilter/nf_tables_api.c|linux-libc-dev|6.1.38-4||
+|MEDIUM|[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)|af_unix UAF|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|openssl|3.0.9-1||
@@ -802,5 +805,9 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
+|UNKNOWN|[CVE-2023-4206](https://nvd.nist.gov/vuln/detail/CVE-2023-4206)|A use-after-free vulnerability in the Linux kernel's net/sched: cls_ro ...|linux-libc-dev|6.1.38-4||
+|UNKNOWN|[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)|A use-after-free vulnerability in the Linux kernel's net/sched: cls_fw ...|linux-libc-dev|6.1.38-4||
+|UNKNOWN|[CVE-2023-4208](https://nvd.nist.gov/vuln/detail/CVE-2023-4208)|A use-after-free vulnerability in the Linux kernel's net/sched: cls_u3 ...|linux-libc-dev|6.1.38-4||
+|UNKNOWN|[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)|A use-after-free vulnerability in the Linux kernel's net/sched: sch_hf ...|linux-libc-dev|6.1.38-4||
 ***
-Date: 2023-09-06
+Date: 2023-09-07
