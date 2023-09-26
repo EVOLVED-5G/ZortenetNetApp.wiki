@@ -7,9 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 57 |
-| MEDIUM | 222 |
-| LOW | 493 |
+| HIGH | 61 |
+| MEDIUM | 219 |
+| LOW | 494 |
+| UNKNOWN | 1 |
 
 ***
 
@@ -29,6 +30,10 @@
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2023-39616](https://nvd.nist.gov/vuln/detail/CVE-2023-39616)|AOMedia v3.0.0 to v3.5.0 was discovered to contain an invalid read mem ...|libaom3|3.6.0-1||
+|HIGH|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc-bin|2.36-9+deb12u1||
+|HIGH|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc-dev-bin|2.36-9+deb12u1||
+|HIGH|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc6|2.36-9+deb12u1||
+|HIGH|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc6-dev|2.36-9+deb12u1||
 |HIGH|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|out of heap memory issue due to missing limit on header quntity|libcurl3-gnutls|7.88.1-10+deb12u1||
 |HIGH|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|out of heap memory issue due to missing limit on header quntity|libcurl4|7.88.1-10+deb12u1||
 |HIGH|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|out of heap memory issue due to missing limit on header quntity|libcurl4-openssl-dev|7.88.1-10+deb12u1||
@@ -59,12 +64,12 @@
 |HIGH|[CVE-2019-19814](https://nvd.nist.gov/vuln/detail/CVE-2019-19814)|kernel: out-of-bounds write in __remove_dirty_segment in fs/f2fs/segment.c|linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2021-3847](https://nvd.nist.gov/vuln/detail/CVE-2021-3847)|low-privileged user privileges escalation|linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2021-3864](https://nvd.nist.gov/vuln/detail/CVE-2021-3864)|descendant's dumpable setting with certain SUID binaries|linux-libc-dev|6.1.52-1||
-|HIGH|[CVE-2023-1194](https://nvd.nist.gov/vuln/detail/CVE-2023-1194)|use-after-free in parse_lease_state()|linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2023-3397](https://nvd.nist.gov/vuln/detail/CVE-2023-3397)|slab-use-after-free Write in txEnd due to race condition|linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2023-3640](https://nvd.nist.gov/vuln/detail/CVE-2023-3640)|a per-cpu entry area leak was identified through the init_cea_offsets function when prefetchnta and |linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)|Use-after-free in nft_verdict_dump due to a race between set GC and transaction|linux-libc-dev|6.1.52-1||
+|HIGH|[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)|potential slab-out-of-bound access due to integer underflow|linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)|sch_hfsc UAF|linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)|A use-after-free vulnerability in the Linux kernel's net/sched: sch_qf ...|linux-libc-dev|6.1.52-1||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
@@ -109,13 +114,9 @@
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libasan8|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libatomic1|12.2.0-14||
 |MEDIUM|[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)|Stack read overflow in getaddrinfo in no-aaaa mode|libc-bin|2.36-9+deb12u1||
-|MEDIUM|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc-bin|2.36-9+deb12u1||
 |MEDIUM|[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)|Stack read overflow in getaddrinfo in no-aaaa mode|libc-dev-bin|2.36-9+deb12u1||
-|MEDIUM|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc-dev-bin|2.36-9+deb12u1||
 |MEDIUM|[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)|Stack read overflow in getaddrinfo in no-aaaa mode|libc6|2.36-9+deb12u1||
-|MEDIUM|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc6|2.36-9+deb12u1||
 |MEDIUM|[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)|Stack read overflow in getaddrinfo in no-aaaa mode|libc6-dev|2.36-9+deb12u1||
-|MEDIUM|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc6-dev|2.36-9+deb12u1||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libcc1-0|12.2.0-14||
 |MEDIUM|[CVE-2023-32570](https://nvd.nist.gov/vuln/detail/CVE-2023-32570)|VideoLAN dav1d before 1.2.0 has a thread_task.c race condition that ca ...|libdav1d6|1.0.0-2||
 |MEDIUM|[CVE-2023-27102](https://nvd.nist.gov/vuln/detail/CVE-2023-27102)|Libde265 v1.0.11 was discovered to contain a segmentation violation vi ...|libde265-0|1.0.11-1||
@@ -285,6 +286,7 @@
 |MEDIUM|[CVE-2023-4010](https://nvd.nist.gov/vuln/detail/CVE-2023-4010)|malformed USB descriptor leads to infinite loop in usb_giveback_urb()|linux-libc-dev|6.1.52-1||
 |MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|use-after-free in ch_flower_stats_cb()|linux-libc-dev|6.1.52-1||
 |MEDIUM|[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)|integer overflow in igmpv3_newpack leading to exploitable memory access|linux-libc-dev|6.1.52-1||
+|MEDIUM|[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)|Possible DOS from guest to host invringh_kiov_advance in vhost driver at drivers/vhost/vringh.c|linux-libc-dev|6.1.52-1||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|openssl|3.0.9-1||
@@ -329,10 +331,10 @@
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|g++-12|12.2.0-14||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|gcc-12|12.2.0-14||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|gcc-12-base|12.2.0-14||
-|LOW|[CVE-2018-1000021](https://nvd.nist.gov/vuln/detail/CVE-2018-1000021)|git: client prints server-sent ANSI escape codes to the terminal, allowing for unverified messages t|git|1:2.39.2-1.1||
+|LOW|[CVE-2018-1000021](https://nvd.nist.gov/vuln/detail/CVE-2018-1000021)|client prints server-sent ANSI escape codes to the terminal, allowing for unverified messages to pot|git|1:2.39.2-1.1||
 |LOW|[CVE-2022-24975](https://nvd.nist.gov/vuln/detail/CVE-2022-24975)|git: The --mirror option for git leaks secret for deleted content, aka the "GitBleed"|git|1:2.39.2-1.1||
 |LOW|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)|malicious placement of crafted messages when git was compiled with runtime prefix|git|1:2.39.2-1.1||
-|LOW|[CVE-2018-1000021](https://nvd.nist.gov/vuln/detail/CVE-2018-1000021)|git: client prints server-sent ANSI escape codes to the terminal, allowing for unverified messages t|git-man|1:2.39.2-1.1||
+|LOW|[CVE-2018-1000021](https://nvd.nist.gov/vuln/detail/CVE-2018-1000021)|client prints server-sent ANSI escape codes to the terminal, allowing for unverified messages to pot|git-man|1:2.39.2-1.1||
 |LOW|[CVE-2022-24975](https://nvd.nist.gov/vuln/detail/CVE-2022-24975)|git: The --mirror option for git leaks secret for deleted content, aka the "GitBleed"|git-man|1:2.39.2-1.1||
 |LOW|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)|malicious placement of crafted messages when git was compiled with runtime prefix|git-man|1:2.39.2-1.1||
 |LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gnupg|2.2.40-1.1||
@@ -737,9 +739,9 @@
 |LOW|[CVE-2022-2961](https://nvd.nist.gov/vuln/detail/CVE-2022-2961)|race condition in rose_bind()|linux-libc-dev|6.1.52-1||
 |LOW|[CVE-2022-3238](https://nvd.nist.gov/vuln/detail/CVE-2022-3238)|ntfs3 local privledge escalation if NTFS character set and remount and umount called simultaneously|linux-libc-dev|6.1.52-1||
 |LOW|[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)|Race condition between mgslpc_ioctl and mgslpc_detach|linux-libc-dev|6.1.52-1||
-|LOW|[CVE-2022-44032](https://nvd.nist.gov/vuln/detail/CVE-2022-44032)|Kernel: Race between cmm_open() and cm4000_detach() result in UAF|linux-libc-dev|6.1.52-1||
-|LOW|[CVE-2022-44033](https://nvd.nist.gov/vuln/detail/CVE-2022-44033)|Kernel: A race condition between cm4040_open() and reader_detach() may result in UAF|linux-libc-dev|6.1.52-1||
-|LOW|[CVE-2022-44034](https://nvd.nist.gov/vuln/detail/CVE-2022-44034)|Kernel: A use-after-free due to race between scr24x_open()  and scr24x_remove()|linux-libc-dev|6.1.52-1||
+|LOW|[CVE-2022-44032](https://nvd.nist.gov/vuln/detail/CVE-2022-44032)|Race between cmm_open() and cm4000_detach() result in UAF|linux-libc-dev|6.1.52-1||
+|LOW|[CVE-2022-44033](https://nvd.nist.gov/vuln/detail/CVE-2022-44033)|A race condition between cm4040_open() and reader_detach() may result in UAF|linux-libc-dev|6.1.52-1||
+|LOW|[CVE-2022-44034](https://nvd.nist.gov/vuln/detail/CVE-2022-44034)|A use-after-free due to race between scr24x_open()  and scr24x_remove()|linux-libc-dev|6.1.52-1||
 |LOW|[CVE-2022-45884](https://nvd.nist.gov/vuln/detail/CVE-2022-45884)|use-after-free due to race condition occurring in dvb_register_device()|linux-libc-dev|6.1.52-1||
 |LOW|[CVE-2022-45885](https://nvd.nist.gov/vuln/detail/CVE-2022-45885)|use-after-free due to race condition occurring in dvb_frontend.c|linux-libc-dev|6.1.52-1||
 |LOW|[CVE-2022-45886](https://nvd.nist.gov/vuln/detail/CVE-2022-45886)|use-after-free due to race condition occurring in dvb_net.c|linux-libc-dev|6.1.52-1||
@@ -764,7 +766,7 @@
 |LOW|[CVE-2018-15919](https://nvd.nist.gov/vuln/detail/CVE-2018-15919)|User enumeration via malformed packets in authentication requests|openssh-client|1:9.2p1-2||
 |LOW|[CVE-2019-6110](https://nvd.nist.gov/vuln/detail/CVE-2019-6110)|openssh: Acceptance and display of arbitrary stderr allows for spoofing of scp client output|openssh-client|1:9.2p1-2||
 |LOW|[CVE-2020-14145](https://nvd.nist.gov/vuln/detail/CVE-2020-14145)|openssh: Observable discrepancy leading to an information leak in the algorithm negotiation|openssh-client|1:9.2p1-2||
-|LOW|[CVE-2020-15778](https://nvd.nist.gov/vuln/detail/CVE-2020-15778)|openssh: scp allows command injection when using backtick characters in the destination argument|openssh-client|1:9.2p1-2||
+|LOW|[CVE-2020-15778](https://nvd.nist.gov/vuln/detail/CVE-2020-15778)|scp allows command injection when using backtick characters in the destination argument|openssh-client|1:9.2p1-2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|openssl|3.0.9-1||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|openssl|3.0.9-1||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|passwd|1:4.13+dfsg1-1+b1||
@@ -792,5 +794,7 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
+|LOW|[GHSA-v8gr-m533-ghj9](https://nvd.nist.gov/vuln/detail/GHSA-v8gr-m533-ghj9)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.4|
+|UNKNOWN|[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)|[wild pointer access in rsvp classifer in the Linux kernel]|linux-libc-dev|6.1.52-1||
 ***
-Date: 2023-09-21
+Date: 2023-09-26

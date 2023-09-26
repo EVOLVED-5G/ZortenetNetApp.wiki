@@ -184,11 +184,11 @@
 |MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.19|
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|245.4-4ubuntu3.13|245.4-4ubuntu3.15|
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|buffer overrun in format_timespan() function|libsystemd0|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
-|MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
+|MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setting|libsystemd0|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libtinfo6|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|245.4-4ubuntu3.13|245.4-4ubuntu3.15|
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|buffer overrun in format_timespan() function|libudev1|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
-|MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
+|MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setting|libudev1|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)|util-linux: Unauthorized unmount of FUSE filesystems belonging to users with similar uid|libuuid1|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)|Unauthorized unmount of filesystems in libmount|libuuid1|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libwind0-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
@@ -239,26 +239,26 @@
 |LOW|[CVE-2021-3671](https://nvd.nist.gov/vuln/detail/CVE-2021-3671)|samba: Null pointer dereference on missing sname in TGS-REQ|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
 |LOW|[CVE-2016-10228](https://nvd.nist.gov/vuln/detail/CVE-2016-10228)|glibc: iconv program can hang when invoked with the -c option|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2016-20013](https://nvd.nist.gov/vuln/detail/CVE-2016-20013)||libc-bin|2.31-0ubuntu9.2||
-|LOW|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR encoding|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)|glibc: iconv when processing invalid multi-byte input sequences fails to advance the input state, wh|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2020-29562](https://nvd.nist.gov/vuln/detail/CVE-2020-29562)|glibc: assertion failure in iconv when converting invalid UCS4|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2020-6096](https://nvd.nist.gov/vuln/detail/CVE-2020-6096)|glibc: signed comparison vulnerability in the ARMv7 memcpy function|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2021-27645](https://nvd.nist.gov/vuln/detail/CVE-2021-27645)|glibc: Use-after-free in addgetnetgrentX function in netgroupcache.c|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
-|LOW|[CVE-2021-3326](https://nvd.nist.gov/vuln/detail/CVE-2021-3326)|glibc: Assertion failure in ISO-2022-JP-3 gconv module related to combining characters|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2021-3326](https://nvd.nist.gov/vuln/detail/CVE-2021-3326)|Assertion failure in ISO-2022-JP-3 gconv module related to combining characters|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2021-35942](https://nvd.nist.gov/vuln/detail/CVE-2021-35942)|Arbitrary read in wordexp()|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
-|LOW|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|glibc: Stack-based buffer overflow in svcunix_create via long pathnames|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
-|LOW|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|glibc: Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|Stack-based buffer overflow in svcunix_create via long pathnames|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2016-10228](https://nvd.nist.gov/vuln/detail/CVE-2016-10228)|glibc: iconv program can hang when invoked with the -c option|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2016-20013](https://nvd.nist.gov/vuln/detail/CVE-2016-20013)||libc6|2.31-0ubuntu9.2||
-|LOW|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR encoding|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)|glibc: iconv when processing invalid multi-byte input sequences fails to advance the input state, wh|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2020-29562](https://nvd.nist.gov/vuln/detail/CVE-2020-29562)|glibc: assertion failure in iconv when converting invalid UCS4|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2020-6096](https://nvd.nist.gov/vuln/detail/CVE-2020-6096)|glibc: signed comparison vulnerability in the ARMv7 memcpy function|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2021-27645](https://nvd.nist.gov/vuln/detail/CVE-2021-27645)|glibc: Use-after-free in addgetnetgrentX function in netgroupcache.c|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
-|LOW|[CVE-2021-3326](https://nvd.nist.gov/vuln/detail/CVE-2021-3326)|glibc: Assertion failure in ISO-2022-JP-3 gconv module related to combining characters|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2021-3326](https://nvd.nist.gov/vuln/detail/CVE-2021-3326)|Assertion failure in ISO-2022-JP-3 gconv module related to combining characters|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2021-35942](https://nvd.nist.gov/vuln/detail/CVE-2021-35942)|Arbitrary read in wordexp()|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
-|LOW|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|glibc: Stack-based buffer overflow in svcunix_create via long pathnames|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
-|LOW|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|glibc: Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|Stack-based buffer overflow in svcunix_create via long pathnames|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)|curl: bad local IPv6 connection reuse|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.10|
 |LOW|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.10|
 |LOW|[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)|CERTINFO never-ending busy-loop|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.11|
@@ -321,4 +321,4 @@
 |LOW|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|ps buffer overflow|procps|2:3.3.16-1ubuntu2.3||
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.30+dfsg-7ubuntu0.20.04.1|1.30+dfsg-7ubuntu0.20.04.2|
 ***
-Date: 2023-09-21
+Date: 2023-09-26
