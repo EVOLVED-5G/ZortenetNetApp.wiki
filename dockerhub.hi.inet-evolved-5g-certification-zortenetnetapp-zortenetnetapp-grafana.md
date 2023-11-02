@@ -7,9 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 1 |
-| HIGH | 30 |
+| HIGH | 32 |
 | MEDIUM | 186 |
-| LOW | 103 |
+| LOW | 107 |
 
 ***
 
@@ -30,6 +30,7 @@
 |HIGH|[CVE-2022-27191](https://nvd.nist.gov/vuln/detail/CVE-2022-27191)|crash in a golang.org/x/crypto/ssh server|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20220314234659-1baeb1ce4c0b|
 |HIGH|[CVE-2022-27664](https://nvd.nist.gov/vuln/detail/CVE-2022-27664)|handle server errors after sending GOAWAY|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.0.0-20220906165146-f3363e06e74c|
 |HIGH|[CVE-2022-41723](https://nvd.nist.gov/vuln/detail/CVE-2022-41723)|avoid quadratic complexity in HPACK decoding|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.7.0|
+|HIGH|[CVE-2023-39325](https://nvd.nist.gov/vuln/detail/CVE-2023-39325)|rapid stream resets can cause excessive work (CVE-2023-44487)|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.17.0|
 |HIGH|[CVE-2021-38561](https://nvd.nist.gov/vuln/detail/CVE-2021-38561)|out-of-bounds read in golang.org/x/text/language leads to DoS|golang.org/x/text|v0.3.6|0.3.7|
 |HIGH|[CVE-2022-32149](https://nvd.nist.gov/vuln/detail/CVE-2022-32149)|ParseAcceptLanguage takes a long time to parse complex tags|golang.org/x/text|v0.3.6|0.3.8|
 |HIGH|[GHSA-m425-mq94-257g](https://nvd.nist.gov/vuln/detail/GHSA-m425-mq94-257g)|gRPC-Go HTTP/2 Rapid Reset vulnerability|google.golang.org/grpc|v1.40.0|1.56.3, 1.57.1, 1.58.3|
@@ -44,6 +45,7 @@
 |HIGH|[CVE-2022-27191](https://nvd.nist.gov/vuln/detail/CVE-2022-27191)|crash in a golang.org/x/crypto/ssh server|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20220314234659-1baeb1ce4c0b|
 |HIGH|[CVE-2022-27664](https://nvd.nist.gov/vuln/detail/CVE-2022-27664)|handle server errors after sending GOAWAY|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.0.0-20220906165146-f3363e06e74c|
 |HIGH|[CVE-2022-41723](https://nvd.nist.gov/vuln/detail/CVE-2022-41723)|avoid quadratic complexity in HPACK decoding|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.7.0|
+|HIGH|[CVE-2023-39325](https://nvd.nist.gov/vuln/detail/CVE-2023-39325)|rapid stream resets can cause excessive work (CVE-2023-44487)|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.17.0|
 |HIGH|[CVE-2021-38561](https://nvd.nist.gov/vuln/detail/CVE-2021-38561)|out-of-bounds read in golang.org/x/text/language leads to DoS|golang.org/x/text|v0.3.6|0.3.7|
 |HIGH|[CVE-2022-32149](https://nvd.nist.gov/vuln/detail/CVE-2022-32149)|ParseAcceptLanguage takes a long time to parse complex tags|golang.org/x/text|v0.3.6|0.3.8|
 |HIGH|[GHSA-m425-mq94-257g](https://nvd.nist.gov/vuln/detail/GHSA-m425-mq94-257g)|gRPC-Go HTTP/2 Rapid Reset vulnerability|google.golang.org/grpc|v1.40.0|1.56.3, 1.57.1, 1.58.3|
@@ -223,17 +225,17 @@
 |MEDIUM|[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)|A flaw found in zlib when compressing (not decompressing) certain inputs|zlib1g|1:1.2.11.dfsg-2ubuntu1.2|1:1.2.11.dfsg-2ubuntu1.3|
 |MEDIUM|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header extra fie|zlib1g|1:1.2.11.dfsg-2ubuntu1.2|1:1.2.11.dfsg-2ubuntu1.5|
 |MEDIUM|[CVE-2022-46146](https://nvd.nist.gov/vuln/detail/CVE-2022-46146)|authentication bypass via cache poisoning|github.com/prometheus/exporter-toolkit|v0.6.1|0.7.2, 0.8.2|
-|MEDIUM|[CVE-2023-39325](https://nvd.nist.gov/vuln/detail/CVE-2023-39325)|rapid stream resets can cause excessive work (CVE-2023-44487)|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.17.0|
 |MEDIUM|[CVE-2023-3978](https://nvd.nist.gov/vuln/detail/CVE-2023-3978)|Cross site scripting|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.13.0|
 |MEDIUM|[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)|Multiple HTTP/2 enabled web servers are vulnerable to a DDoS attack (Rapid Reset Attack)|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.17.0|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210806184541-e5e7981a1069|0.0.0-20220412211240-33da011f77ad|
+|MEDIUM|[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)|Multiple HTTP/2 enabled web servers are vulnerable to a DDoS attack (Rapid Reset Attack)|google.golang.org/grpc|v1.40.0|1.58.3, 1.57.1, 1.56.3|
 |MEDIUM|[CVE-2021-36157](https://nvd.nist.gov/vuln/detail/CVE-2021-36157)|Grafana Cortex directory traversal|github.com/cortexproject/cortex|v1.8.2-0.20210428155238-d382e1d80eaf||
 |MEDIUM|[CVE-2021-36156](https://nvd.nist.gov/vuln/detail/CVE-2021-36156)|Path traversal in Grafana Loki|github.com/grafana/loki|v1.6.2-0.20210520072447-15d417efe103|2.3.0|
 |MEDIUM|[CVE-2022-46146](https://nvd.nist.gov/vuln/detail/CVE-2022-46146)|authentication bypass via cache poisoning|github.com/prometheus/exporter-toolkit|v0.6.1|0.7.2, 0.8.2|
-|MEDIUM|[CVE-2023-39325](https://nvd.nist.gov/vuln/detail/CVE-2023-39325)|rapid stream resets can cause excessive work (CVE-2023-44487)|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.17.0|
 |MEDIUM|[CVE-2023-3978](https://nvd.nist.gov/vuln/detail/CVE-2023-3978)|Cross site scripting|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.13.0|
 |MEDIUM|[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)|Multiple HTTP/2 enabled web servers are vulnerable to a DDoS attack (Rapid Reset Attack)|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.17.0|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210806184541-e5e7981a1069|0.0.0-20220412211240-33da011f77ad|
+|MEDIUM|[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)|Multiple HTTP/2 enabled web servers are vulnerable to a DDoS attack (Rapid Reset Attack)|google.golang.org/grpc|v1.40.0|1.58.3, 1.57.1, 1.56.3|
 |LOW|[CVE-2019-18276](https://nvd.nist.gov/vuln/detail/CVE-2019-18276)|when effective UID is not equal to its real UID the saved UID is not dropped|bash|5.0-6ubuntu1.1|5.0-6ubuntu1.2|
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.30-3ubuntu2||
 |LOW|[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)|curl: bad local IPv6 connection reuse|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.10|
@@ -260,6 +262,8 @@
 |LOW|[CVE-2021-35942](https://nvd.nist.gov/vuln/detail/CVE-2021-35942)|Arbitrary read in wordexp()|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|Stack-based buffer overflow in svcunix_create via long pathnames|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc-bin|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc-bin|2.31-0ubuntu9.2||
+|LOW|[CVE-2023-4813](https://nvd.nist.gov/vuln/detail/CVE-2023-4813)|potential use-after-free in gaih_inet()|libc-bin|2.31-0ubuntu9.2||
 |LOW|[CVE-2016-10228](https://nvd.nist.gov/vuln/detail/CVE-2016-10228)|glibc: iconv program can hang when invoked with the -c option|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2016-20013](https://nvd.nist.gov/vuln/detail/CVE-2016-20013)||libc6|2.31-0ubuntu9.2||
 |LOW|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR encoding|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
@@ -271,6 +275,8 @@
 |LOW|[CVE-2021-35942](https://nvd.nist.gov/vuln/detail/CVE-2021-35942)|Arbitrary read in wordexp()|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|Stack-based buffer overflow in svcunix_create via long pathnames|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |LOW|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
+|LOW|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc6|2.31-0ubuntu9.2||
+|LOW|[CVE-2023-4813](https://nvd.nist.gov/vuln/detail/CVE-2023-4813)|potential use-after-free in gaih_inet()|libc6|2.31-0ubuntu9.2||
 |LOW|[CVE-2022-27775](https://nvd.nist.gov/vuln/detail/CVE-2022-27775)|curl: bad local IPv6 connection reuse|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.10|
 |LOW|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.10|
 |LOW|[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)|CERTINFO never-ending busy-loop|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.11|
@@ -338,4 +344,4 @@
 |LOW|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|ps buffer overflow|procps|2:3.3.16-1ubuntu2.3||
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.30+dfsg-7ubuntu0.20.04.1|1.30+dfsg-7ubuntu0.20.04.2|
 ***
-Date: 2023-10-31
+Date: 2023-11-02
