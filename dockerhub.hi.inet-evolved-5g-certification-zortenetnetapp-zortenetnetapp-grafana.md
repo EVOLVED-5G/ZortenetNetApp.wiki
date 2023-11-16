@@ -344,4 +344,4 @@
 |LOW|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|procps: ps buffer overflow|procps|2:3.3.16-1ubuntu2.3|2:3.3.16-1ubuntu2.4|
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.30+dfsg-7ubuntu0.20.04.1|1.30+dfsg-7ubuntu0.20.04.2|
 ***
-Date: 2023-11-15
+Date: 2023-11-16

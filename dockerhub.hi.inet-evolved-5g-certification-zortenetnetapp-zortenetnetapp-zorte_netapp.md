@@ -7,9 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 55 |
-| MEDIUM | 224 |
+| HIGH | 58 |
+| MEDIUM | 221 |
 | LOW | 500 |
+| UNKNOWN | 1 |
 
 ***
 
@@ -53,6 +54,8 @@
 |HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|python: file path truncation at \0 characters|libpython3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|python: urllib.parse url blocklisting bypass|libpython3.11-stdlib|3.11.2-6||
 |HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|python: file path truncation at \0 characters|libpython3.11-stdlib|3.11.2-6||
+|HIGH|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|libssl-dev|3.0.11-1~deb12u2||
+|HIGH|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|libssl3|3.0.11-1~deb12u2||
 |HIGH|[CVE-2013-7445](https://nvd.nist.gov/vuln/detail/CVE-2013-7445)|kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2019-19449](https://nvd.nist.gov/vuln/detail/CVE-2019-19449)|kernel: mounting a crafted f2fs filesystem image can lead to slab-out-of-bounds read access in f2fs_|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2019-19814](https://nvd.nist.gov/vuln/detail/CVE-2019-19814)|kernel: out-of-bounds write in __remove_dirty_segment in fs/f2fs/segment.c|linux-libc-dev|6.1.55-1||
@@ -66,6 +69,7 @@
 |HIGH|[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)|use-after-free vulnerability in the smb client component|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5633](https://nvd.nist.gov/vuln/detail/CVE-2023-5633)|kernel: vmwgfx: reference count issue leads to use-after-free in surface handling|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)|kernel: A heap out-of-bounds write|linux-libc-dev|6.1.55-1||
+|HIGH|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|openssl|3.0.11-1~deb12u2||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|perl: CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|perl: CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|perl-base|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|perl: CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|perl-modules-5.36|5.36.0-7||
@@ -225,8 +229,6 @@
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-stdlib|3.11.2-6||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|libpython3.11-stdlib|3.11.2-6||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libquadmath0|12.2.0-14||
-|MEDIUM|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|libssl-dev|3.0.11-1~deb12u2||
-|MEDIUM|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|libssl3|3.0.11-1~deb12u2||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libstdc++-12-dev|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libstdc++6|12.2.0-14||
 |MEDIUM|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiff-dev|4.5.0-6||
@@ -280,7 +282,7 @@
 |MEDIUM|[CVE-2023-34324](https://nvd.nist.gov/vuln/detail/CVE-2023-34324)|[linux/xen: Possible deadlock in Linux kernel event handling]|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-37454](https://nvd.nist.gov/vuln/detail/CVE-2023-37454)|use-after-free write in udf_close_lvid|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-4010](https://nvd.nist.gov/vuln/detail/CVE-2023-4010)|malformed USB descriptor leads to infinite loop in usb_giveback_urb()|linux-libc-dev|6.1.55-1||
-|MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|use-after-free in ch_flower_stats_cb()|linux-libc-dev|6.1.55-1||
+|MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|kernel: cxgb4: use-after-free in ch_flower_stats_cb()|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)|kernel: NULL pointer dereference vulnerability in io_uring_show_fdinfo|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-47233](https://nvd.nist.gov/vuln/detail/CVE-2023-47233)|kernel: Use after free in brcmf_cfg80211_escan_timeout_worker in drivers/net/wireless/broadcom/brcm8|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)|kernel: KVM: SVM: improper check in svm_set_x2apic_msr_interception allows direct access to host x2a|linux-libc-dev|6.1.55-1||
@@ -288,7 +290,6 @@
 |MEDIUM|[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)|use-after-free due to addition and removal of rules from chain bindings within the same transaction|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-6039](https://nvd.nist.gov/vuln/detail/CVE-2023-6039)|kernel: use-after-free in drivers/net/usb/lan78xx.c in lan78xx_disconnect|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|shadow-utils: possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
-|MEDIUM|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|openssl|3.0.11-1~deb12u2||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|shadow-utils: possible password leak during passwd(1) change|passwd|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|procps: ps buffer overflow|procps|2:4.0.2-3||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11|3.11.2-6||
@@ -799,5 +800,6 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
+|UNKNOWN|[CVE-2023-5981](https://nvd.nist.gov/vuln/detail/CVE-2023-5981)|[ttiming side-channel inside RSA-PSK key exchange]|libgnutls30|3.7.9-2||
 ***
-Date: 2023-11-15
+Date: 2023-11-16
