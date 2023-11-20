@@ -21,11 +21,11 @@
 |HIGH|[CVE-2022-24407](https://nvd.nist.gov/vuln/detail/CVE-2022-24407)|failure to properly escape SQL input allows an attacker to execute arbitrary SQL commands|libsasl2-2|2.1.27+dfsg-2|2.1.27+dfsg-2ubuntu0.1|
 |HIGH|[CVE-2022-24407](https://nvd.nist.gov/vuln/detail/CVE-2022-24407)|failure to properly escape SQL input allows an attacker to execute arbitrary SQL commands|libsasl2-modules|2.1.27+dfsg-2|2.1.27+dfsg-2ubuntu0.1|
 |HIGH|[CVE-2022-24407](https://nvd.nist.gov/vuln/detail/CVE-2022-24407)|failure to properly escape SQL input allows an attacker to execute arbitrary SQL commands|libsasl2-modules-db|2.1.27+dfsg-2|2.1.27+dfsg-2ubuntu0.1|
-|HIGH|[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)|Infinite loop in BN_mod_sqrt() reachable when parsing certificates|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.12|
+|HIGH|[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)|openssl: Infinite loop in BN_mod_sqrt() reachable when parsing certificates|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.12|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
-|HIGH|[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)|Infinite loop in BN_mod_sqrt() reachable when parsing certificates|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.12|
+|HIGH|[CVE-2022-0778](https://nvd.nist.gov/vuln/detail/CVE-2022-0778)|openssl: Infinite loop in BN_mod_sqrt() reachable when parsing certificates|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.12|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
-|HIGH|[CVE-2022-21698](https://nvd.nist.gov/vuln/detail/CVE-2022-21698)|Denial of service using InstrumentHandlerCounter|github.com/prometheus/client_golang|v1.11.0|1.11.1|
+|HIGH|[CVE-2022-21698](https://nvd.nist.gov/vuln/detail/CVE-2022-21698)|prometheus/client_golang: Denial of service using InstrumentHandlerCounter|github.com/prometheus/client_golang|v1.11.0|1.11.1|
 |HIGH|[CVE-2021-43565](https://nvd.nist.gov/vuln/detail/CVE-2021-43565)|empty plaintext packet causes panic|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20211202192323-5770296d904e|
 |HIGH|[CVE-2022-27191](https://nvd.nist.gov/vuln/detail/CVE-2022-27191)|crash in a golang.org/x/crypto/ssh server|golang.org/x/crypto|v0.0.0-20210616213533-5ff15b29337e|0.0.0-20220314234659-1baeb1ce4c0b|
 |HIGH|[CVE-2022-27664](https://nvd.nist.gov/vuln/detail/CVE-2022-27664)|golang: net/http: handle server errors after sending GOAWAY|golang.org/x/net|v0.0.0-20210726213435-c6fcb2dbf985|0.0.0-20220906165146-f3363e06e74c|
@@ -37,7 +37,7 @@
 |HIGH|[CVE-2022-28948](https://nvd.nist.gov/vuln/detail/CVE-2022-28948)|crash when attempting to deserialize invalid input|gopkg.in/yaml.v3|v3.0.0-20210107192922-496545a6307b|3.0.0-20220521103104-8f96da9f5d5e|
 |HIGH|[CVE-2023-28119](https://nvd.nist.gov/vuln/detail/CVE-2023-28119)|crewjam/saml: Denial Of Service Via Deflate Decompression Bomb|github.com/crewjam/saml|v0.4.6-0.20201227203850-bca570abb2ce|0.4.13|
 |HIGH|[CVE-2023-45683](https://nvd.nist.gov/vuln/detail/CVE-2023-45683)|Cross-Site-Scripting (XSS) in github.com/crewjam/saml|github.com/crewjam/saml|v0.4.6-0.20201227203850-bca570abb2ce|0.4.14|
-|HIGH|[CVE-2022-21698](https://nvd.nist.gov/vuln/detail/CVE-2022-21698)|Denial of service using InstrumentHandlerCounter|github.com/prometheus/client_golang|v1.11.0|1.11.1|
+|HIGH|[CVE-2022-21698](https://nvd.nist.gov/vuln/detail/CVE-2022-21698)|prometheus/client_golang: Denial of service using InstrumentHandlerCounter|github.com/prometheus/client_golang|v1.11.0|1.11.1|
 |HIGH|[CVE-2020-7711](https://nvd.nist.gov/vuln/detail/CVE-2020-7711)|goxmldsig:  sending malformed XML signatures could result in a crash|github.com/russellhaering/goxmldsig|v1.1.0|1.1.1|
 |HIGH|[CVE-2020-7731](https://nvd.nist.gov/vuln/detail/CVE-2020-7731)|github.com/russellhaering/gosaml2 is vulnerable to NULL Pointer Dereference|github.com/russellhaering/goxmldsig|v1.1.0|1.1.1|
 |HIGH|[GHSA-gq5r-cc4w-g8xf](https://nvd.nist.gov/vuln/detail/GHSA-gq5r-cc4w-g8xf)|gosaml2 is vulnerable to NULL Pointer Dereference from malformed XML signatures|github.com/russellhaering/goxmldsig|v1.1.0|1.1.1|
@@ -71,7 +71,7 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|krb5: Denial of service through freeing uninitialized pointer|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3116](https://nvd.nist.gov/vuln/detail/CVE-2022-3116)||libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
@@ -103,7 +103,7 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|krb5: Denial of service through freeing uninitialized pointer|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3116](https://nvd.nist.gov/vuln/detail/CVE-2022-3116)||libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
@@ -142,7 +142,7 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|krb5: Denial of service through freeing uninitialized pointer|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libkrb5-26-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3116](https://nvd.nist.gov/vuln/detail/CVE-2022-3116)||libkrb5-26-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libkrb5-26-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
@@ -153,11 +153,11 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|krb5: Denial of service through freeing uninitialized pointer|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
-|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|krb5: Denial of service through freeing uninitialized pointer|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.4|
 |MEDIUM|[CVE-2022-29155](https://nvd.nist.gov/vuln/detail/CVE-2022-29155)|OpenLDAP SQL injection|libldap-2.4-2|2.4.49+dfsg-2ubuntu1.8|2.4.49+dfsg-2ubuntu1.9|
 |MEDIUM|[CVE-2022-29155](https://nvd.nist.gov/vuln/detail/CVE-2022-29155)|OpenLDAP SQL injection|libldap-common|2.4.49+dfsg-2ubuntu1.8|2.4.49+dfsg-2ubuntu1.9|
 |MEDIUM|[CVE-2020-22916](https://nvd.nist.gov/vuln/detail/CVE-2020-22916)|Denial of service via decompression of crafted file|liblzma5|5.2.4-1ubuntu1||
@@ -180,21 +180,21 @@
 |MEDIUM|[CVE-2020-35527](https://nvd.nist.gov/vuln/detail/CVE-2020-35527)|Out of bounds access during table rename|libsqlite3-0|3.31.1-4ubuntu0.2|3.31.1-4ubuntu0.4|
 |MEDIUM|[CVE-2022-35737](https://nvd.nist.gov/vuln/detail/CVE-2022-35737)|an array-bounds overflow if billions of bytes are used in a string argument to a C API|libsqlite3-0|3.31.1-4ubuntu0.2|3.31.1-4ubuntu0.5|
 |MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|libss2|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
-|MEDIUM|[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)|NULL pointer dereference during rekeying with algorithm guessing|libssh-4|0.9.3-2ubuntu2.2|0.9.3-2ubuntu2.3|
-|MEDIUM|[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)|authorization bypass in pki_verify_data_signature|libssh-4|0.9.3-2ubuntu2.2|0.9.3-2ubuntu2.3|
+|MEDIUM|[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)|libssh: NULL pointer dereference during rekeying with algorithm guessing|libssh-4|0.9.3-2ubuntu2.2|0.9.3-2ubuntu2.3|
+|MEDIUM|[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)|libssh: authorization bypass in pki_verify_data_signature|libssh-4|0.9.3-2ubuntu2.2|0.9.3-2ubuntu2.3|
 |MEDIUM|[CVE-2022-1292](https://nvd.nist.gov/vuln/detail/CVE-2022-1292)|c_rehash script allows command injection|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.13|
 |MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|the c_rehash script allows command injection|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.15|
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|AES OCB fails to encrypt some bytes|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.16|
-|MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
+|MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
 |MEDIUM|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|double free after calling PEM_read_bio_ex|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
 |MEDIUM|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|use-after-free following BIO_new_NDEF|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
 |MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|openssl: Possible DoS translating ASN.1 object identifiers|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.19|
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|245.4-4ubuntu3.13|245.4-4ubuntu3.15|
-|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|buffer overrun in format_timespan() function|libsystemd0|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
+|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setting|libsystemd0|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses: Local users can trigger security-relevant memory corruption via malformed data|libtinfo6|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|245.4-4ubuntu3.13|245.4-4ubuntu3.15|
-|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|buffer overrun in format_timespan() function|libudev1|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
+|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setting|libudev1|245.4-4ubuntu3.13|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)|util-linux: Unauthorized unmount of FUSE filesystems belonging to users with similar uid|libuuid1|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)|Unauthorized unmount of filesystems in libmount|libuuid1|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
@@ -213,7 +213,7 @@
 |MEDIUM|[CVE-2022-1292](https://nvd.nist.gov/vuln/detail/CVE-2022-1292)|c_rehash script allows command injection|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.13|
 |MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|the c_rehash script allows command injection|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.15|
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|AES OCB fails to encrypt some bytes|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.16|
-|MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
+|MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
 |MEDIUM|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|double free after calling PEM_read_bio_ex|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
 |MEDIUM|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|use-after-free following BIO_new_NDEF|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.17|
 |MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|openssl: Possible DoS translating ASN.1 object identifiers|openssl|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.19|
@@ -306,8 +306,8 @@
 |LOW|[CVE-2022-28321](https://nvd.nist.gov/vuln/detail/CVE-2022-28321)|pam: authentication bypass for SSH logins|libpam-modules-bin|1.3.1-5ubuntu4.3|1.3.1-5ubuntu4.4|
 |LOW|[CVE-2022-28321](https://nvd.nist.gov/vuln/detail/CVE-2022-28321)|pam: authentication bypass for SSH logins|libpam-runtime|1.3.1-5ubuntu4.3|1.3.1-5ubuntu4.4|
 |LOW|[CVE-2022-28321](https://nvd.nist.gov/vuln/detail/CVE-2022-28321)|pam: authentication bypass for SSH logins|libpam0g|1.3.1-5ubuntu4.3|1.3.1-5ubuntu4.4|
-|LOW|[CVE-2022-1586](https://nvd.nist.gov/vuln/detail/CVE-2022-1586)|Out-of-bounds read in compile_xclass_matchingpath in pcre2_jit_compile.c|libpcre2-8-0|10.34-7|10.34-7ubuntu0.1|
-|LOW|[CVE-2022-1587](https://nvd.nist.gov/vuln/detail/CVE-2022-1587)|Out-of-bounds read in get_recurse_data_length in pcre2_jit_compile.c|libpcre2-8-0|10.34-7|10.34-7ubuntu0.1|
+|LOW|[CVE-2022-1586](https://nvd.nist.gov/vuln/detail/CVE-2022-1586)|pcre2: Out-of-bounds read in compile_xclass_matchingpath in pcre2_jit_compile.c|libpcre2-8-0|10.34-7|10.34-7ubuntu0.1|
+|LOW|[CVE-2022-1587](https://nvd.nist.gov/vuln/detail/CVE-2022-1587)|pcre2: Out-of-bounds read in get_recurse_data_length in pcre2_jit_compile.c|libpcre2-8-0|10.34-7|10.34-7ubuntu0.1|
 |LOW|[CVE-2017-11164](https://nvd.nist.gov/vuln/detail/CVE-2017-11164)|OP_KETRMAX feature in the match function in pcre_exec.c|libpcre3|2:8.39-12build1||
 |LOW|[CVE-2019-20838](https://nvd.nist.gov/vuln/detail/CVE-2019-20838)|pcre: Buffer over-read in JIT when UTF is disabled and \X or \R has fixed quantifier greater than 1|libpcre3|2:8.39-12build1|2:8.39-12ubuntu0.1|
 |LOW|[CVE-2020-14155](https://nvd.nist.gov/vuln/detail/CVE-2020-14155)|pcre: Integer overflow when parsing callout numeric arguments|libpcre3|2:8.39-12build1|2:8.39-12ubuntu0.1|
@@ -344,4 +344,4 @@
 |LOW|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|procps: ps buffer overflow|procps|2:3.3.16-1ubuntu2.3|2:3.3.16-1ubuntu2.4|
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.30+dfsg-7ubuntu0.20.04.1|1.30+dfsg-7ubuntu0.20.04.2|
 ***
-Date: 2023-11-16
+Date: 2023-11-20
