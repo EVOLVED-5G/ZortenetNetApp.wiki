@@ -804,4 +804,4 @@
 |UNKNOWN|[CVE-2023-47471](https://nvd.nist.gov/vuln/detail/CVE-2023-47471)|Buffer Overflow vulnerability in strukturag libde265 v1.10.12 allows a ...|libde265-0|1.0.11-1||
 |UNKNOWN|[CVE-2023-5981](https://nvd.nist.gov/vuln/detail/CVE-2023-5981)|[ttiming side-channel inside RSA-PSK key exchange]|libgnutls30|3.7.9-2||
 ***
-Date: 2023-11-20
+Date: 2023-11-21
