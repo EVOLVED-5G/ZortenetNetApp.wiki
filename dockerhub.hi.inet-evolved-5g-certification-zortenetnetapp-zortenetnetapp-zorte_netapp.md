@@ -297,7 +297,7 @@
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|python3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|authorization header disclosure on redirect|wget|1.21.3-1+b2||
 |MEDIUM|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|untrusted root certificates|certifi|2021.10.8|2022.12.07|
-|MEDIUM|[CVE-2023-5752](https://nvd.nist.gov/vuln/detail/CVE-2023-5752)|When installing a package from a Mercurial VCS URL  (ie "pip install   ...|pip|23.0.1|23.3|
+|MEDIUM|[CVE-2023-5752](https://nvd.nist.gov/vuln/detail/CVE-2023-5752)|pip: Mercurial configuration injectable in repo revision when installing via pip|pip|23.0.1|23.3|
 |MEDIUM|[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)|python-requests: Unintended leak of Proxy-Authorization header|requests|2.26.0|2.31.0|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|2.6.1||
 |LOW|[TEMP-0841856-B18BAF](https://nvd.nist.gov/vuln/detail/TEMP-0841856-B18BAF)|[Privilege escalation possible to other user than root]|bash|5.2.15-2+b2||
