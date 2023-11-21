@@ -247,7 +247,7 @@
 |LOW|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|curl: GSS delegation too eager connection re-use|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|SSH connection too eager reuse still|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|curl: IDN wildcard match may lead to Improper Cerificate Validation|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
-|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
+|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|curl: more POST-after-PUT confusion|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
 |LOW|[CVE-2023-38546](https://nvd.nist.gov/vuln/detail/CVE-2023-38546)|curl: cookie injection with none file|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.20|
 |LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpgv|2.2.19-3ubuntu2.1||
 |LOW|[CVE-2021-3671](https://nvd.nist.gov/vuln/detail/CVE-2021-3671)|samba: Null pointer dereference on missing sname in TGS-REQ|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.1|
@@ -286,7 +286,7 @@
 |LOW|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|curl: GSS delegation too eager connection re-use|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|SSH connection too eager reuse still|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|curl: IDN wildcard match may lead to Improper Cerificate Validation|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
-|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
+|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|curl: more POST-after-PUT confusion|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.19|
 |LOW|[CVE-2023-38546](https://nvd.nist.gov/vuln/detail/CVE-2023-38546)|curl: cookie injection with none file|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.20|
 |LOW|[CVE-2021-43618](https://nvd.nist.gov/vuln/detail/CVE-2021-43618)|Integer overflow and resultant buffer overflow via crafted input|libgmp10|2:6.2.0+dfsg-4|2:6.2.0+dfsg-4ubuntu0.1|
 |LOW|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|Null pointer dereference in MD_UPDATE|libgnutls30|3.6.13-2ubuntu1.6|3.6.13-2ubuntu1.7|
