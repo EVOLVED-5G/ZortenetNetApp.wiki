@@ -7,9 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 58 |
-| MEDIUM | 220 |
-| LOW | 502 |
+| HIGH | 54 |
+| MEDIUM | 216 |
+| LOW | 500 |
 | UNKNOWN | 2 |
 
 ***
@@ -46,10 +46,6 @@
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7|2.5.0-2||
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7-dev|2.5.0-2||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|perl: CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|libperl5.36|5.36.0-7||
-|HIGH|[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)|postgresql: extension script @substitutions@ within quoting allow SQL injection|libpq-dev|15.3-0+deb12u1|15.5-0+deb12u1|
-|HIGH|[CVE-2023-5869](https://nvd.nist.gov/vuln/detail/CVE-2023-5869)|postgresql: Buffer overrun from integer overflow in array modification|libpq-dev|15.3-0+deb12u1|15.5-0+deb12u1|
-|HIGH|[CVE-2023-39417](https://nvd.nist.gov/vuln/detail/CVE-2023-39417)|postgresql: extension script @substitutions@ within quoting allow SQL injection|libpq5|15.3-0+deb12u1|15.5-0+deb12u1|
-|HIGH|[CVE-2023-5869](https://nvd.nist.gov/vuln/detail/CVE-2023-5869)|postgresql: Buffer overrun from integer overflow in array modification|libpq5|15.3-0+deb12u1|15.5-0+deb12u1|
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|python: urllib.parse url blocklisting bypass|libpython3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|python: file path truncation at \0 characters|libpython3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|python: urllib.parse url blocklisting bypass|libpython3.11-stdlib|3.11.2-6||
@@ -217,10 +213,6 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|ImageMagick: Heap use-after-free in coders/bmp.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
-|MEDIUM|[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)|postgresql: MERGE fails to enforce UPDATE or SELECT row security policies|libpq-dev|15.3-0+deb12u1|15.5-0+deb12u1|
-|MEDIUM|[CVE-2023-5868](https://nvd.nist.gov/vuln/detail/CVE-2023-5868)|postgresql: Memory disclosure in aggregate function calls|libpq-dev|15.3-0+deb12u1|15.5-0+deb12u1|
-|MEDIUM|[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)|postgresql: MERGE fails to enforce UPDATE or SELECT row security policies|libpq5|15.3-0+deb12u1|15.5-0+deb12u1|
-|MEDIUM|[CVE-2023-5868](https://nvd.nist.gov/vuln/detail/CVE-2023-5868)|postgresql: Memory disclosure in aggregate function calls|libpq5|15.3-0+deb12u1|15.5-0+deb12u1|
 |MEDIUM|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|procps: ps buffer overflow|libproc2-0|2:4.0.2-3||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|libpython3.11-minimal|3.11.2-6||
@@ -630,8 +622,6 @@
 |LOW|[CVE-2023-37769](https://nvd.nist.gov/vuln/detail/CVE-2023-37769)|stress-test master commit e4c878 was discovered to contain a FPE vulne ...|libpixman-1-dev|0.42.2-1||
 |LOW|[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)|libpng: hardcoded value leads to heap-overflow|libpng-dev|1.6.39-2||
 |LOW|[CVE-2021-4214](https://nvd.nist.gov/vuln/detail/CVE-2021-4214)|libpng: hardcoded value leads to heap-overflow|libpng16-16|1.6.39-2||
-|LOW|[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)|postgresql: Role pg_signal_backend can signal certain superuser processes.|libpq-dev|15.3-0+deb12u1|15.5-0+deb12u1|
-|LOW|[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)|postgresql: Role pg_signal_backend can signal certain superuser processes.|libpq5|15.3-0+deb12u1|15.5-0+deb12u1|
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|libpython3.11-minimal|3.11.2-6||
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|libpython3.11-stdlib|3.11.2-6||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libquadmath0|12.2.0-14||
