@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 3 |
 | HIGH | 54 |
-| MEDIUM | 216 |
+| MEDIUM | 217 |
 | LOW | 500 |
 | UNKNOWN | 2 |
 
@@ -119,6 +119,7 @@
 |MEDIUM|[CVE-2021-46312](https://nvd.nist.gov/vuln/detail/CVE-2021-46312)|An issue was discovered IW44EncodeCodec.cpp in djvulibre 3.5.28 in all ...|libdjvulibre21|3.5.28-2+b1||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libgcc-12-dev|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libgcc-s1|12.2.0-14||
+|MEDIUM|[CVE-2023-5981](https://nvd.nist.gov/vuln/detail/CVE-2023-5981)|[ttiming side-channel inside RSA-PSK key exchange]|libgnutls30|3.7.9-2||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libgomp1|12.2.0-14||
 |MEDIUM|[CVE-2023-29659](https://nvd.nist.gov/vuln/detail/CVE-2023-29659)|A Segmentation fault caused by a floating point exception exists in li ...|libheif1|1.15.1-1||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libitm1|12.2.0-14||
@@ -791,7 +792,7 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
+|UNKNOWN|[CVE-2023-43887](https://nvd.nist.gov/vuln/detail/CVE-2023-43887)||libde265-0|1.0.11-1||
 |UNKNOWN|[CVE-2023-47471](https://nvd.nist.gov/vuln/detail/CVE-2023-47471)|Buffer Overflow vulnerability in strukturag libde265 v1.10.12 allows a ...|libde265-0|1.0.11-1||
-|UNKNOWN|[CVE-2023-5981](https://nvd.nist.gov/vuln/detail/CVE-2023-5981)|[ttiming side-channel inside RSA-PSK key exchange]|libgnutls30|3.7.9-2||
 ***
-Date: 2023-11-21
+Date: 2023-11-22

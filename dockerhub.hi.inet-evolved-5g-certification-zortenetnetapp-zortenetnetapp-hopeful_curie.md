@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 21 |
 | HIGH | 331 |
-| MEDIUM | 501 |
+| MEDIUM | 502 |
 | LOW | 795 |
 | UNKNOWN | 2 |
 
@@ -40,12 +40,12 @@
 |CRITICAL|[CVE-2023-45853](https://nvd.nist.gov/vuln/detail/CVE-2023-45853)|zlib: integer overflow and resultant heap-based buffer overflow in zipOpenNewFileInZip4_6|zlib1g|1:1.2.11.dfsg-2+deb11u2||
 |CRITICAL|[CVE-2023-45853](https://nvd.nist.gov/vuln/detail/CVE-2023-45853)|zlib: integer overflow and resultant heap-based buffer overflow in zipOpenNewFileInZip4_6|zlib1g-dev|1:1.2.11.dfsg-2+deb11u2||
 |HIGH|[CVE-2022-3715](https://nvd.nist.gov/vuln/detail/CVE-2022-3715)|a heap-buffer-overflow in valid_parameter_transform|bash|5.1-2+deb11u1||
-|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|comerr-dev|2.1-1.46.2-2||
+|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|comerr-dev|2.1-1.46.2-2||
 |HIGH|[CVE-2022-42916](https://nvd.nist.gov/vuln/detail/CVE-2022-42916)|HSTS bypass via IDN|curl|7.74.0-1.3+deb11u7||
 |HIGH|[CVE-2022-43551](https://nvd.nist.gov/vuln/detail/CVE-2022-43551)|HSTS bypass via IDN|curl|7.74.0-1.3+deb11u7||
 |HIGH|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|TELNET option IAC injection|curl|7.74.0-1.3+deb11u7|7.74.0-1.3+deb11u8|
 |HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|SFTP path ~ resolving discrepancy|curl|7.74.0-1.3+deb11u7|7.74.0-1.3+deb11u8|
-|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|e2fsprogs|1.46.2-2||
+|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|e2fsprogs|1.46.2-2||
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|git: by feeding specially crafted input to `git apply --reject`, a path outside the working tree can|git|1:2.30.2-1+deb11u2||
 |HIGH|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)|git: arbitrary configuration injection when renaming or deleting a section from a configuration file|git|1:2.30.2-1+deb11u2||
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|git: by feeding specially crafted input to `git apply --reject`, a path outside the working tree can|git-man|1:2.30.2-1+deb11u2||
@@ -87,7 +87,7 @@
 |HIGH|[CVE-2023-4911](https://nvd.nist.gov/vuln/detail/CVE-2023-4911)|glibc: buffer overflow in ld.so leading to privilege escalation|libc-dev-bin|2.31-13+deb11u5|2.31-13+deb11u7|
 |HIGH|[CVE-2023-4911](https://nvd.nist.gov/vuln/detail/CVE-2023-4911)|glibc: buffer overflow in ld.so leading to privilege escalation|libc6|2.31-13+deb11u5|2.31-13+deb11u7|
 |HIGH|[CVE-2023-4911](https://nvd.nist.gov/vuln/detail/CVE-2023-4911)|glibc: buffer overflow in ld.so leading to privilege escalation|libc6-dev|2.31-13+deb11u5|2.31-13+deb11u7|
-|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|libcom-err2|1.46.2-2||
+|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libcom-err2|1.46.2-2||
 |HIGH|[CVE-2022-42916](https://nvd.nist.gov/vuln/detail/CVE-2022-42916)|HSTS bypass via IDN|libcurl3-gnutls|7.74.0-1.3+deb11u7||
 |HIGH|[CVE-2022-43551](https://nvd.nist.gov/vuln/detail/CVE-2022-43551)|HSTS bypass via IDN|libcurl3-gnutls|7.74.0-1.3+deb11u7||
 |HIGH|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|TELNET option IAC injection|libcurl3-gnutls|7.74.0-1.3+deb11u7|7.74.0-1.3+deb11u8|
@@ -101,7 +101,7 @@
 |HIGH|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|TELNET option IAC injection|libcurl4-openssl-dev|7.74.0-1.3+deb11u7|7.74.0-1.3+deb11u8|
 |HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|SFTP path ~ resolving discrepancy|libcurl4-openssl-dev|7.74.0-1.3+deb11u7|7.74.0-1.3+deb11u8|
 |HIGH|[CVE-2023-27103](https://nvd.nist.gov/vuln/detail/CVE-2023-27103)|Libde265 v1.0.11 was discovered to contain a heap buffer overflow via  ...|libde265-0|1.0.11-0+deb11u1||
-|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|libext2fs2|1.46.2-2||
+|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libext2fs2|1.46.2-2||
 |HIGH|[CVE-2021-33560](https://nvd.nist.gov/vuln/detail/CVE-2021-33560)|mishandles ElGamal encryption because it lacks exponent blinding to address a side-channel attack ag|libgcrypt20|1.8.7-6||
 |HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|glib: GVariant offset table entry size is not checked in is_normal()|libglib2.0-0|2.66.8-1||
 |HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|glib: GVariant offset table entry size is not checked in is_normal()|libglib2.0-bin|2.66.8-1||
@@ -248,7 +248,7 @@
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|python: urllib.parse url blocklisting bypass|libpython3.9-stdlib|3.9.2-1||
 |HIGH|[CVE-2021-31239](https://nvd.nist.gov/vuln/detail/CVE-2021-31239)|sqlite: denial of service via the appendvfs.c function|libsqlite3-0|3.34.1-3||
 |HIGH|[CVE-2021-31239](https://nvd.nist.gov/vuln/detail/CVE-2021-31239)|sqlite: denial of service via the appendvfs.c function|libsqlite3-dev|3.34.1-3||
-|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|libss2|1.46.2-2||
+|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libss2|1.46.2-2||
 |HIGH|[CVE-2020-22218](https://nvd.nist.gov/vuln/detail/CVE-2020-22218)|use-of-uninitialized-value in _libssh2_transport_read|libssh2-1|1.9.0-2||
 |HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|openssl: Denial of service by excessive resource usage in verifying X509 policy constraints|libssl-dev|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
 |HIGH|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|libssl-dev|1.1.1n-0+deb11u4||
@@ -341,7 +341,7 @@
 |HIGH|[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)|kernel: use-after-free in sch_qfq network scheduler|linux-libc-dev|5.10.162-1|5.10.197-1|
 |HIGH|[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)|kernel: use after free in nvmet_tcp_free_crypto in NVMe|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)|kernel: A heap out-of-bounds write|linux-libc-dev|5.10.162-1||
-|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
+|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|ncurses-base|6.2+20201114-2|6.2+20201114-2+deb11u1|
 |HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses: Local users can trigger security-relevant memory corruption via malformed data|ncurses-base|6.2+20201114-2|6.2+20201114-2+deb11u2|
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|ncurses-bin|6.2+20201114-2|6.2+20201114-2+deb11u1|
@@ -476,6 +476,7 @@
 |MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|glib: GVariant deserialisation does not match spec for non-normal data|libglib2.0-dev|2.66.8-1||
 |MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|glib: g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-dev-bin|2.66.8-1||
 |MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|glib: GVariant deserialisation does not match spec for non-normal data|libglib2.0-dev-bin|2.66.8-1||
+|MEDIUM|[CVE-2023-5981](https://nvd.nist.gov/vuln/detail/CVE-2023-5981)|[ttiming side-channel inside RSA-PSK key exchange]|libgnutls30|3.7.1-5+deb11u3||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libgomp1|10.2.1-6||
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|krb5: Denial of service through freeing uninitialized pointer|libgssapi-krb5-2|1.18.3-6+deb11u3|1.18.3-6+deb11u4|
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|krb5: Denial of service through freeing uninitialized pointer|libgssrpc4|1.18.3-6+deb11u3|1.18.3-6+deb11u4|
@@ -1456,11 +1457,11 @@
 |LOW|[CVE-2023-5870](https://nvd.nist.gov/vuln/detail/CVE-2023-5870)|postgresql: Role pg_signal_backend can signal certain superuser processes.|libpq5|13.9-0+deb11u1|13.13-0+deb11u1|
 |LOW|[CVE-2020-27619](https://nvd.nist.gov/vuln/detail/CVE-2020-27619)|Unsafe use of eval() on data retrieved via HTTP in the test suite|libpython3.9-minimal|3.9.2-1||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|libpython3.9-minimal|3.9.2-1||
-|LOW|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|buffer overflow in the SHA-3 reference implementation|libpython3.9-minimal|3.9.2-1||
+|LOW|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|libpython3.9-minimal|3.9.2-1||
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|libpython3.9-minimal|3.9.2-1||
 |LOW|[CVE-2020-27619](https://nvd.nist.gov/vuln/detail/CVE-2020-27619)|Unsafe use of eval() on data retrieved via HTTP in the test suite|libpython3.9-stdlib|3.9.2-1||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|libpython3.9-stdlib|3.9.2-1||
-|LOW|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|buffer overflow in the SHA-3 reference implementation|libpython3.9-stdlib|3.9.2-1||
+|LOW|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|libpython3.9-stdlib|3.9.2-1||
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|libpython3.9-stdlib|3.9.2-1||
 |LOW|[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)|libsepol: use-after-free in __cil_verify_classperms()|libsepol1|3.1-1||
 |LOW|[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)|libsepol: use-after-free in __cil_verify_classperms()|libsepol1|3.1-1||
@@ -1653,11 +1654,11 @@
 |LOW|[CVE-2022-24106](https://nvd.nist.gov/vuln/detail/CVE-2022-24106)|In Xpdf prior to 4.04, the DCT (JPEG) decoder was incorrectly allowing ...|poppler-utils|20.09.0-3.1+deb11u1||
 |LOW|[CVE-2020-27619](https://nvd.nist.gov/vuln/detail/CVE-2020-27619)|Unsafe use of eval() on data retrieved via HTTP in the test suite|python3.9|3.9.2-1||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.9|3.9.2-1||
-|LOW|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|buffer overflow in the SHA-3 reference implementation|python3.9|3.9.2-1||
+|LOW|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|python3.9|3.9.2-1||
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|python3.9|3.9.2-1||
 |LOW|[CVE-2020-27619](https://nvd.nist.gov/vuln/detail/CVE-2020-27619)|Unsafe use of eval() on data retrieved via HTTP in the test suite|python3.9-minimal|3.9.2-1||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.9-minimal|3.9.2-1||
-|LOW|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|buffer overflow in the SHA-3 reference implementation|python3.9-minimal|3.9.2-1||
+|LOW|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|python3.9-minimal|3.9.2-1||
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|python3.9-minimal|3.9.2-1||
 |LOW|[TEMP-0517018-A83CE6](https://nvd.nist.gov/vuln/detail/TEMP-0517018-A83CE6)|[sysvinit: no-root option in expert installer exposes locally exploitable security flaw]|sysvinit-utils|2.96-7+deb11u1||
 |LOW|[CVE-2005-2541](https://nvd.nist.gov/vuln/detail/CVE-2005-2541)|tar: does not properly warn the user when extracting setuid or setgid files|tar|1.34+dfsg-1||
@@ -1666,7 +1667,7 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|Null pointer dereference in Unicode strings code|unzip|6.0-26+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
+|UNKNOWN|[CVE-2023-43887](https://nvd.nist.gov/vuln/detail/CVE-2023-43887)||libde265-0|1.0.11-0+deb11u1||
 |UNKNOWN|[CVE-2023-47471](https://nvd.nist.gov/vuln/detail/CVE-2023-47471)|Buffer Overflow vulnerability in strukturag libde265 v1.10.12 allows a ...|libde265-0|1.0.11-0+deb11u1||
-|UNKNOWN|[CVE-2023-5981](https://nvd.nist.gov/vuln/detail/CVE-2023-5981)|[ttiming side-channel inside RSA-PSK key exchange]|libgnutls30|3.7.1-5+deb11u3||
 ***
-Date: 2023-11-21
+Date: 2023-11-22

@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 1 |
 | HIGH | 32 |
-| MEDIUM | 186 |
+| MEDIUM | 187 |
 | LOW | 107 |
 
 ***
@@ -63,7 +63,7 @@
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.16|
 |MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|curl: FTP too eager connection reuse|curl|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
 |MEDIUM|[CVE-2022-1664](https://nvd.nist.gov/vuln/detail/CVE-2022-1664)|Dpkg::Source::Archive in dpkg, the Debian package management system, b ...|dpkg|1.19.7ubuntu3|1.19.7ubuntu3.2|
-|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|e2fsprogs|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
+|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|e2fsprogs|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
 |MEDIUM|[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)|util-linux: Unauthorized unmount of FUSE filesystems belonging to users with similar uid|fdisk|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)|Unauthorized unmount of filesystems in libmount|fdisk|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gpgv|2.2.19-3ubuntu2.1|2.2.19-3ubuntu2.2|
@@ -85,7 +85,7 @@
 |MEDIUM|[CVE-2023-5156](https://nvd.nist.gov/vuln/detail/CVE-2023-5156)|glibc: DoS due to memory leak in getaddrinfo.c|libc-bin|2.31-0ubuntu9.2||
 |MEDIUM|[CVE-2021-3999](https://nvd.nist.gov/vuln/detail/CVE-2021-3999)|Off-by-one buffer overflow/underflow in getcwd()|libc6|2.31-0ubuntu9.2|2.31-0ubuntu9.7|
 |MEDIUM|[CVE-2023-5156](https://nvd.nist.gov/vuln/detail/CVE-2023-5156)|glibc: DoS due to memory leak in getaddrinfo.c|libc6|2.31-0ubuntu9.2||
-|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|libcom-err2|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
+|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libcom-err2|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
 |MEDIUM|[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)|curl: OAUTH2 bearer bypass in connection re-use|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.10|
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.10|
 |MEDIUM|[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)|TLS and SSH connection too eager reuse|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.11|
@@ -95,11 +95,12 @@
 |MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|curl: Use-after-free triggered by an HTTP proxy deny response|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.15|
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.16|
 |MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|curl: FTP too eager connection reuse|libcurl4|7.68.0-1ubuntu2.7|7.68.0-1ubuntu2.18|
-|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|libext2fs2|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
+|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libext2fs2|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
 |MEDIUM|[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)|util-linux: Unauthorized unmount of FUSE filesystems belonging to users with similar uid|libfdisk1|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)|Unauthorized unmount of filesystems in libmount|libfdisk1|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)|Double free during gnutls_pkcs7_verify|libgnutls30|3.6.13-2ubuntu1.6|3.6.13-2ubuntu1.7|
 |MEDIUM|[CVE-2023-0361](https://nvd.nist.gov/vuln/detail/CVE-2023-0361)|timing side-channel in the TLS RSA key exchange code|libgnutls30|3.6.13-2ubuntu1.6|3.6.13-2ubuntu1.8|
+|MEDIUM|[CVE-2023-5981](https://nvd.nist.gov/vuln/detail/CVE-2023-5981)|[ttiming side-channel inside RSA-PSK key exchange]|libgnutls30|3.6.13-2ubuntu1.6|3.6.13-2ubuntu1.9|
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
@@ -179,7 +180,7 @@
 |MEDIUM|[CVE-2020-35525](https://nvd.nist.gov/vuln/detail/CVE-2020-35525)|Null pointer derreference in src/select.c|libsqlite3-0|3.31.1-4ubuntu0.2|3.31.1-4ubuntu0.4|
 |MEDIUM|[CVE-2020-35527](https://nvd.nist.gov/vuln/detail/CVE-2020-35527)|Out of bounds access during table rename|libsqlite3-0|3.31.1-4ubuntu0.2|3.31.1-4ubuntu0.4|
 |MEDIUM|[CVE-2022-35737](https://nvd.nist.gov/vuln/detail/CVE-2022-35737)|an array-bounds overflow if billions of bytes are used in a string argument to a C API|libsqlite3-0|3.31.1-4ubuntu0.2|3.31.1-4ubuntu0.5|
-|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|libss2|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
+|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libss2|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
 |MEDIUM|[CVE-2023-1667](https://nvd.nist.gov/vuln/detail/CVE-2023-1667)|libssh: NULL pointer dereference during rekeying with algorithm guessing|libssh-4|0.9.3-2ubuntu2.2|0.9.3-2ubuntu2.3|
 |MEDIUM|[CVE-2023-2283](https://nvd.nist.gov/vuln/detail/CVE-2023-2283)|libssh: authorization bypass in pki_verify_data_signature|libssh-4|0.9.3-2ubuntu2.2|0.9.3-2ubuntu2.3|
 |MEDIUM|[CVE-2022-1292](https://nvd.nist.gov/vuln/detail/CVE-2022-1292)|c_rehash script allows command injection|libssl1.1|1.1.1f-1ubuntu2.8|1.1.1f-1ubuntu2.13|
@@ -205,7 +206,7 @@
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libwind0-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-44640](https://nvd.nist.gov/vuln/detail/CVE-2022-44640)|Heimdal before 7.7.1 allows remote attackers to execute arbitrary code ...|libwind0-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-45142](https://nvd.nist.gov/vuln/detail/CVE-2022-45142)|samba: CVE-2022-3437 fix introduced a logic inversion|libwind0-heimdal|7.7.0+dfsg-1ubuntu1|7.7.0+dfsg-1ubuntu1.4|
-|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|logsave|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
+|MEDIUM|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.45.5-2ubuntu1|1.45.5-2ubuntu1.1|
 |MEDIUM|[CVE-2021-3995](https://nvd.nist.gov/vuln/detail/CVE-2021-3995)|util-linux: Unauthorized unmount of FUSE filesystems belonging to users with similar uid|mount|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2021-3996](https://nvd.nist.gov/vuln/detail/CVE-2021-3996)|Unauthorized unmount of filesystems in libmount|mount|2.34-0.1ubuntu9.1|2.34-0.1ubuntu9.3|
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses: Local users can trigger security-relevant memory corruption via malformed data|ncurses-base|6.2-0ubuntu2|6.2-0ubuntu2.1|
@@ -344,4 +345,4 @@
 |LOW|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|procps: ps buffer overflow|procps|2:3.3.16-1ubuntu2.3|2:3.3.16-1ubuntu2.4|
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.30+dfsg-7ubuntu0.20.04.1|1.30+dfsg-7ubuntu0.20.04.2|
 ***
-Date: 2023-11-21
+Date: 2023-11-22
