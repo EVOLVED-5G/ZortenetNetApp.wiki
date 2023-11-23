@@ -7,9 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 54 |
-| MEDIUM | 217 |
-| LOW | 500 |
+| HIGH | 51 |
+| MEDIUM | 220 |
+| LOW | 503 |
 | UNKNOWN | 2 |
 
 ***
@@ -30,7 +30,7 @@
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2023-39616](https://nvd.nist.gov/vuln/detail/CVE-2023-39616)|AOMedia v3.0.0 to v3.5.0 was discovered to contain an invalid read mem ...|libaom3|3.6.0-1||
 |HIGH|[CVE-2023-27103](https://nvd.nist.gov/vuln/detail/CVE-2023-27103)|Libde265 v1.0.11 was discovered to contain a heap buffer overflow via  ...|libde265-0|1.0.11-1||
-|HIGH|[CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193)|allows attackers to trigger O(n^2) growth via consecutive marks|libharfbuzz0b|6.0.0+dfsg-3||
+|HIGH|[CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193)|harfbuzz: allows attackers to trigger O(n^2) growth via consecutive marks|libharfbuzz0b|6.0.0+dfsg-3||
 |HIGH|[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)|null pointer dereference in  ber_memalloc_x  function|libldap-2.5-0|2.5.13+dfsg-5||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
@@ -50,8 +50,6 @@
 |HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|python: file path truncation at \0 characters|libpython3.11-minimal|3.11.2-6||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|python: urllib.parse url blocklisting bypass|libpython3.11-stdlib|3.11.2-6||
 |HIGH|[CVE-2023-41105](https://nvd.nist.gov/vuln/detail/CVE-2023-41105)|python: file path truncation at \0 characters|libpython3.11-stdlib|3.11.2-6||
-|HIGH|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|libssl-dev|3.0.11-1~deb12u2||
-|HIGH|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|libssl3|3.0.11-1~deb12u2||
 |HIGH|[CVE-2013-7445](https://nvd.nist.gov/vuln/detail/CVE-2013-7445)|kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2019-19449](https://nvd.nist.gov/vuln/detail/CVE-2019-19449)|kernel: mounting a crafted f2fs filesystem image can lead to slab-out-of-bounds read access in f2fs_|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2019-19814](https://nvd.nist.gov/vuln/detail/CVE-2019-19814)|kernel: out-of-bounds write in __remove_dirty_segment in fs/f2fs/segment.c|linux-libc-dev|6.1.55-1||
@@ -65,7 +63,6 @@
 |HIGH|[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)|kernel: use-after-free vulnerability in the smb client component|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5633](https://nvd.nist.gov/vuln/detail/CVE-2023-5633)|kernel: vmwgfx: reference count issue leads to use-after-free in surface handling|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5717](https://nvd.nist.gov/vuln/detail/CVE-2023-5717)|kernel: A heap out-of-bounds write|linux-libc-dev|6.1.55-1||
-|HIGH|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|openssl|3.0.11-1~deb12u2||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|perl: CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|perl: CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|perl-base|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|perl: CPAN.pm does not verify TLS certificates when downloading distributions over HTTPS|perl-modules-5.36|5.36.0-7||
@@ -220,6 +217,8 @@
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.11-stdlib|3.11.2-6||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|libpython3.11-stdlib|3.11.2-6||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libquadmath0|12.2.0-14||
+|MEDIUM|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|libssl-dev|3.0.11-1~deb12u2||
+|MEDIUM|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|libssl3|3.0.11-1~deb12u2||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libstdc++-12-dev|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libstdc++6|12.2.0-14||
 |MEDIUM|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|libtiff: Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiff-dev|4.5.0-6||
@@ -229,8 +228,8 @@
 |MEDIUM|[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)|libtiff: tiffcrop: null pointer dereference in TIFFClose()|libtiff-dev|4.5.0-6||
 |MEDIUM|[CVE-2023-3576](https://nvd.nist.gov/vuln/detail/CVE-2023-3576)|memory leak in tiffcrop.c|libtiff-dev|4.5.0-6||
 |MEDIUM|[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)|libtiff: segmentation fault in Fax3Encode in libtiff/tif_fax3.c|libtiff-dev|4.5.0-6||
-|MEDIUM|[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)|integer overflow in tiffcp.c|libtiff-dev|4.5.0-6||
-|MEDIUM|[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)|potential integer overflow in raw2tiff.c|libtiff-dev|4.5.0-6||
+|MEDIUM|[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)|libtiff: integer overflow in tiffcp.c|libtiff-dev|4.5.0-6||
+|MEDIUM|[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)|libtiff: potential integer overflow in raw2tiff.c|libtiff-dev|4.5.0-6||
 |MEDIUM|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|libtiff: Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-26965](https://nvd.nist.gov/vuln/detail/CVE-2023-26965)|libtiff: heap-based use after free via a crafted TIFF image in loadImage() in tiffcrop.c|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|libtiff: Buffer Overflow in uv_encode()|libtiff6|4.5.0-6||
@@ -238,8 +237,8 @@
 |MEDIUM|[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)|libtiff: tiffcrop: null pointer dereference in TIFFClose()|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-3576](https://nvd.nist.gov/vuln/detail/CVE-2023-3576)|memory leak in tiffcrop.c|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)|libtiff: segmentation fault in Fax3Encode in libtiff/tif_fax3.c|libtiff6|4.5.0-6||
-|MEDIUM|[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)|integer overflow in tiffcp.c|libtiff6|4.5.0-6||
-|MEDIUM|[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)|potential integer overflow in raw2tiff.c|libtiff6|4.5.0-6||
+|MEDIUM|[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)|libtiff: integer overflow in tiffcp.c|libtiff6|4.5.0-6||
+|MEDIUM|[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)|libtiff: potential integer overflow in raw2tiff.c|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-25433](https://nvd.nist.gov/vuln/detail/CVE-2023-25433)|libtiff: Buffer Overflow via /libtiff/tools/tiffcrop.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-26965](https://nvd.nist.gov/vuln/detail/CVE-2023-26965)|libtiff: heap-based use after free via a crafted TIFF image in loadImage() in tiffcrop.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-26966](https://nvd.nist.gov/vuln/detail/CVE-2023-26966)|libtiff: Buffer Overflow in uv_encode()|libtiffxx6|4.5.0-6||
@@ -247,8 +246,8 @@
 |MEDIUM|[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)|libtiff: tiffcrop: null pointer dereference in TIFFClose()|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-3576](https://nvd.nist.gov/vuln/detail/CVE-2023-3576)|memory leak in tiffcrop.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-3618](https://nvd.nist.gov/vuln/detail/CVE-2023-3618)|libtiff: segmentation fault in Fax3Encode in libtiff/tif_fax3.c|libtiffxx6|4.5.0-6||
-|MEDIUM|[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)|integer overflow in tiffcp.c|libtiffxx6|4.5.0-6||
-|MEDIUM|[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)|potential integer overflow in raw2tiff.c|libtiffxx6|4.5.0-6||
+|MEDIUM|[CVE-2023-40745](https://nvd.nist.gov/vuln/detail/CVE-2023-40745)|libtiff: integer overflow in tiffcp.c|libtiffxx6|4.5.0-6||
+|MEDIUM|[CVE-2023-41175](https://nvd.nist.gov/vuln/detail/CVE-2023-41175)|libtiff: potential integer overflow in raw2tiff.c|libtiffxx6|4.5.0-6||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libtsan2|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libubsan1|12.2.0-14||
 |MEDIUM|[CVE-2023-39615](https://nvd.nist.gov/vuln/detail/CVE-2023-39615)|libxml2: crafted xml can cause global buffer overflow|libxml2|2.9.14+dfsg-1.3~deb12u1||
@@ -282,6 +281,7 @@
 |MEDIUM|[CVE-2023-6039](https://nvd.nist.gov/vuln/detail/CVE-2023-6039)|kernel: use-after-free in drivers/net/usb/lan78xx.c in lan78xx_disconnect|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-6121](https://nvd.nist.gov/vuln/detail/CVE-2023-6121)|kernel: NVMe: info leak due to out-of-bounds read in nvmet_ctrl_find_get|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|shadow-utils: possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
+|MEDIUM|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|openssl: Generating excessively long X9.42 DH keys or checking excessively long X9.42 DH keys or par|openssl|3.0.11-1~deb12u2||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|shadow-utils: possible password leak during passwd(1) change|passwd|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|procps: ps buffer overflow|procps|2:4.0.2-3||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11|3.11.2-6||
@@ -315,7 +315,7 @@
 |LOW|[CVE-2018-9996](https://nvd.nist.gov/vuln/detail/CVE-2018-9996)|binutils: Stack-overflow in libiberty/cplus-dem.c causes crash|binutils-x86-64-linux-gnu|2.40-2||
 |LOW|[CVE-2021-32256](https://nvd.nist.gov/vuln/detail/CVE-2021-32256)|stack-overflow issue in demangle_type in rust-demangle.c.|binutils-x86-64-linux-gnu|2.40-2||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|binutils: Illegal memory access when accessing a zer0-lengthverdef table|binutils-x86-64-linux-gnu|2.40-2||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|bsdutils|1:2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|bsdutils|1:2.38.1-5+b1||
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|9.1-1||
 |LOW|[CVE-2017-18018](https://nvd.nist.gov/vuln/detail/CVE-2017-18018)|coreutils: race condition vulnerability in chown and chgrp|coreutils|9.1-1||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|cpp-12|12.2.0-14||
@@ -377,8 +377,8 @@
 |LOW|[CVE-2018-9996](https://nvd.nist.gov/vuln/detail/CVE-2018-9996)|binutils: Stack-overflow in libiberty/cplus-dem.c causes crash|libbinutils|2.40-2||
 |LOW|[CVE-2021-32256](https://nvd.nist.gov/vuln/detail/CVE-2021-32256)|stack-overflow issue in demangle_type in rust-demangle.c.|libbinutils|2.40-2||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|binutils: Illegal memory access when accessing a zer0-lengthverdef table|libbinutils|2.40-2||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid-dev|2.38.1-5+b1||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid1|2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid-dev|2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid1|2.38.1-5+b1||
 |LOW|[CVE-2016-9797](https://nvd.nist.gov/vuln/detail/CVE-2016-9797)|buffer over-read in l2cap_dump()|libbluetooth-dev|5.66-1||
 |LOW|[CVE-2016-9798](https://nvd.nist.gov/vuln/detail/CVE-2016-9798)|use-after-free in conf_opt()|libbluetooth-dev|5.66-1||
 |LOW|[CVE-2016-9799](https://nvd.nist.gov/vuln/detail/CVE-2016-9799)|bluez: buffer overflow in pklg_read_hci()|libbluetooth-dev|5.66-1||
@@ -583,8 +583,8 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount-dev|2.38.1-5+b1||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount1|2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount-dev|2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount1|2.38.1-5+b1||
 |LOW|[CVE-2017-14988](https://nvd.nist.gov/vuln/detail/CVE-2017-14988)|OpenEXR: Excessive memory allocation in Header::readfrom|libopenexr-3-1-30|3.1.5-5||
 |LOW|[CVE-2021-26945](https://nvd.nist.gov/vuln/detail/CVE-2021-26945)|DeepTiledInputPart>|libopenexr-3-1-30|3.1.5-5||
 |LOW|[CVE-2017-14988](https://nvd.nist.gov/vuln/detail/CVE-2017-14988)|OpenEXR: Excessive memory allocation in Header::readfrom|libopenexr-dev|3.1.5-5||
@@ -626,7 +626,7 @@
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|libpython3.11-minimal|3.11.2-6||
 |LOW|[CVE-2023-24535](https://nvd.nist.gov/vuln/detail/CVE-2023-24535)|panic when parsing an incomplete number|libpython3.11-stdlib|3.11.2-6||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libquadmath0|12.2.0-14||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libsmartcols1|2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libsmartcols1|2.38.1-5+b1||
 |LOW|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.40.1-2||
 |LOW|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-dev|3.40.1-2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl-dev|3.0.11-1~deb12u2||
@@ -646,31 +646,34 @@
 |LOW|[CVE-2017-9117](https://nvd.nist.gov/vuln/detail/CVE-2017-9117)|libtiff: Heap-based buffer over-read in bmp2tiff|libtiff-dev|4.5.0-6||
 |LOW|[CVE-2018-10126](https://nvd.nist.gov/vuln/detail/CVE-2018-10126)|libtiff: NULL pointer dereference in the jpeg_fdct_16x16 function in jfdctint.c|libtiff-dev|4.5.0-6||
 |LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff-dev|4.5.0-6||
-|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff-dev|4.5.0-6||
+|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|libtiff: out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff-dev|4.5.0-6||
 |LOW|[CVE-2023-3164](https://nvd.nist.gov/vuln/detail/CVE-2023-3164)|heap-buffer-overflow in extractImageSection()|libtiff-dev|4.5.0-6||
+|LOW|[CVE-2023-6228](https://nvd.nist.gov/vuln/detail/CVE-2023-6228)|libtiff: heap-based buffer overflow in cpStripToTile() in tools/tiffcp.c|libtiff-dev|4.5.0-6||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiff6|4.5.0-6||
 |LOW|[CVE-2017-17973](https://nvd.nist.gov/vuln/detail/CVE-2017-17973)|libtiff: heap-based use after free in tiff2pdf.c:t2p_writeproc|libtiff6|4.5.0-6||
 |LOW|[CVE-2017-5563](https://nvd.nist.gov/vuln/detail/CVE-2017-5563)|libtiff: Heap-buffer overflow in LZWEncode tif_lzw.c|libtiff6|4.5.0-6||
 |LOW|[CVE-2017-9117](https://nvd.nist.gov/vuln/detail/CVE-2017-9117)|libtiff: Heap-based buffer over-read in bmp2tiff|libtiff6|4.5.0-6||
 |LOW|[CVE-2018-10126](https://nvd.nist.gov/vuln/detail/CVE-2018-10126)|libtiff: NULL pointer dereference in the jpeg_fdct_16x16 function in jfdctint.c|libtiff6|4.5.0-6||
 |LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff6|4.5.0-6||
-|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff6|4.5.0-6||
+|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|libtiff: out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff6|4.5.0-6||
 |LOW|[CVE-2023-3164](https://nvd.nist.gov/vuln/detail/CVE-2023-3164)|heap-buffer-overflow in extractImageSection()|libtiff6|4.5.0-6||
+|LOW|[CVE-2023-6228](https://nvd.nist.gov/vuln/detail/CVE-2023-6228)|libtiff: heap-based buffer overflow in cpStripToTile() in tools/tiffcp.c|libtiff6|4.5.0-6||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiffxx6|4.5.0-6||
 |LOW|[CVE-2017-17973](https://nvd.nist.gov/vuln/detail/CVE-2017-17973)|libtiff: heap-based use after free in tiff2pdf.c:t2p_writeproc|libtiffxx6|4.5.0-6||
 |LOW|[CVE-2017-5563](https://nvd.nist.gov/vuln/detail/CVE-2017-5563)|libtiff: Heap-buffer overflow in LZWEncode tif_lzw.c|libtiffxx6|4.5.0-6||
 |LOW|[CVE-2017-9117](https://nvd.nist.gov/vuln/detail/CVE-2017-9117)|libtiff: Heap-based buffer over-read in bmp2tiff|libtiffxx6|4.5.0-6||
 |LOW|[CVE-2018-10126](https://nvd.nist.gov/vuln/detail/CVE-2018-10126)|libtiff: NULL pointer dereference in the jpeg_fdct_16x16 function in jfdctint.c|libtiffxx6|4.5.0-6||
 |LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiffxx6|4.5.0-6||
-|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiffxx6|4.5.0-6||
+|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|libtiff: out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiffxx6|4.5.0-6||
 |LOW|[CVE-2023-3164](https://nvd.nist.gov/vuln/detail/CVE-2023-3164)|heap-buffer-overflow in extractImageSection()|libtiffxx6|4.5.0-6||
+|LOW|[CVE-2023-6228](https://nvd.nist.gov/vuln/detail/CVE-2023-6228)|libtiff: heap-based buffer overflow in cpStripToTile() in tools/tiffcp.c|libtiffxx6|4.5.0-6||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libtsan2|12.2.0-14||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libubsan1|12.2.0-14||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|252.17-1~deb12u1||
 |LOW|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libudev1|252.17-1~deb12u1||
 |LOW|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libudev1|252.17-1~deb12u1||
 |LOW|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libudev1|252.17-1~deb12u1||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libuuid1|2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libuuid1|2.38.1-5+b1||
 |LOW|[CVE-2007-3476](https://nvd.nist.gov/vuln/detail/CVE-2007-3476)|libgd Denial of service by corrupted GIF images|libwmf-0.2-7|0.2.12-5.1||
 |LOW|[CVE-2007-3477](https://nvd.nist.gov/vuln/detail/CVE-2007-3477)|gd: arc drawing functions can consume large amount of CPU time|libwmf-0.2-7|0.2.12-5.1||
 |LOW|[CVE-2007-3996](https://nvd.nist.gov/vuln/detail/CVE-2007-3996)|php multiple integer overflows in gd|libwmf-0.2-7|0.2.12-5.1||
@@ -755,7 +758,7 @@
 |LOW|[TEMP-0628843-DBAD28](https://nvd.nist.gov/vuln/detail/TEMP-0628843-DBAD28)|[more related to CVE-2005-4890]|login|1:4.13+dfsg1-1+b1||
 |LOW|[CVE-2008-1687](https://nvd.nist.gov/vuln/detail/CVE-2008-1687)|m4: unquoted output of maketemp and mkstemp|m4|1.4.19-3||
 |LOW|[CVE-2008-1688](https://nvd.nist.gov/vuln/detail/CVE-2008-1688)|m4: code execution via -F argument|m4|1.4.19-3||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|mount|2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|mount|2.38.1-5+b1||
 |LOW|[CVE-2007-2243](https://nvd.nist.gov/vuln/detail/CVE-2007-2243)|OpenSSH 4.6 and earlier, when ChallengeResponseAuthentication is enabl ...|openssh-client|1:9.2p1-2+deb12u1||
 |LOW|[CVE-2007-2768](https://nvd.nist.gov/vuln/detail/CVE-2007-2768)|OpenSSH, when using OPIE (One-Time Passwords in Everything) for PAM, a ...|openssh-client|1:9.2p1-2+deb12u1||
 |LOW|[CVE-2008-3234](https://nvd.nist.gov/vuln/detail/CVE-2008-3234)|sshd in OpenSSH 4 on Debian GNU/Linux, and the 20070303 OpenSSH snapsh ...|openssh-client|1:9.2p1-2+deb12u1||
@@ -789,10 +792,10 @@
 |LOW|[CVE-2021-35331](https://nvd.nist.gov/vuln/detail/CVE-2021-35331)|In Tcl 8.6.11, a format string vulnerability in nmakehlp.c might allow ...|tcl8.6|8.6.13+dfsg-2||
 |LOW|[CVE-2021-35331](https://nvd.nist.gov/vuln/detail/CVE-2021-35331)|In Tcl 8.6.11, a format string vulnerability in nmakehlp.c might allow ...|tcl8.6-dev|8.6.13+dfsg-2||
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|Null pointer dereference in Unicode strings code|unzip|6.0-28||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.38.1-5+b1||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
-|UNKNOWN|[CVE-2023-43887](https://nvd.nist.gov/vuln/detail/CVE-2023-43887)||libde265-0|1.0.11-1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
+|UNKNOWN|[CVE-2023-43887](https://nvd.nist.gov/vuln/detail/CVE-2023-43887)|Libde265 v1.0.12 was discovered to contain multiple buffer overflows v ...|libde265-0|1.0.11-1||
 |UNKNOWN|[CVE-2023-47471](https://nvd.nist.gov/vuln/detail/CVE-2023-47471)|Buffer Overflow vulnerability in strukturag libde265 v1.10.12 allows a ...|libde265-0|1.0.11-1||
 ***
-Date: 2023-11-22
+Date: 2023-11-23
